@@ -43,10 +43,10 @@ index 0000000..d76837d
 +           M415 566H609Q616 566 616 573V589Q616 596 609 596H415Q408 596 408 589V573Q408 566 415 566Z"/>
 +</svg>
 diff --git a/RTL8127Dext/RTL8127App/Localizable.xcstrings b/RTL8127Dext/RTL8127App/Localizable.xcstrings
-index 3c816c9..3748874 100644
+index 3c816c9..36c67d5 100644
 --- a/RTL8127Dext/RTL8127App/Localizable.xcstrings
 +++ b/RTL8127Dext/RTL8127App/Localizable.xcstrings
-@@ -1,2055 +1,3452 @@
+@@ -1,2055 +1,3692 @@
  {
 -  "sourceLanguage": "en",
 -  "version": "1.0",
@@ -171,1718 +171,1086 @@ index 3c816c9..3748874 100644
 +        }
 +      }
 +    },
++    "After restarting, open this app and choose Uninstall Completely again." : {
++      "localizations" : {
++        "de" : {
++          "stringUnit" : {
++            "state" : "translated",
++            "value" : "Öffne nach dem Neustart diese App und wähle erneut „Vollständig deinstallieren“."
++          }
++        },
++        "es" : {
++          "stringUnit" : {
++            "state" : "translated",
++            "value" : "Tras reiniciar, abre esta app y vuelve a seleccionar «Desinstalar por completo»."
++          }
++        },
++        "fr" : {
++          "stringUnit" : {
++            "state" : "translated",
++            "value" : "Après le redémarrage, ouvrez cette app et choisissez de nouveau « Désinstaller complètement »."
++          }
++        },
++        "it" : {
++          "stringUnit" : {
++            "state" : "translated",
++            "value" : "Dopo il riavvio, apri questa app e scegli di nuovo «Disinstalla completamente»."
++          }
++        },
++        "ja" : {
++          "stringUnit" : {
++            "state" : "translated",
++            "value" : "再起動後、このアプリを開いて、もう一度「完全にアンインストール」を選択してください。"
++          }
++        },
++        "zh-Hans" : {
++          "stringUnit" : {
++            "state" : "translated",
++            "value" : "重新启动后，打开此应用并再次选择“完全卸载”。"
++          }
++        }
++      }
++    },
 +    "Cancel" : {
 +      "localizations" : {
 +        "de" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Abbrechen"
-           }
-         },
--        "de": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Realtek RTL8127 / RTL8127ATF (SFP+), RTL8126 und RTL8125 Netzwerkkarten."
++          }
++        },
 +        "es" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Cancelar"
-           }
-         },
--        "es": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Tarjetas de red Realtek RTL8127 / RTL8127ATF (SFP+), RTL8126 y RTL8125."
++          }
++        },
 +        "fr" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Annuler"
-           }
-         },
--        "it": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Schede di rete Realtek RTL8127 / RTL8127ATF (SFP+), RTL8126 e RTL8125."
++          }
++        },
 +        "it" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Annulla"
-           }
-         },
--        "ja": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Realtek RTL8127 / RTL8127ATF (SFP+)、RTL8126、RTL8125 ネットワークカード。"
++          }
++        },
 +        "ja" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "キャンセル"
-           }
-         },
--        "zh-Hans": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Realtek RTL8127 / RTL8127ATF (SFP+)、RTL8126 和 RTL8125 网卡。"
++          }
++        },
 +        "zh-Hans" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "取消"
-           }
-         }
-       }
-     },
--    "Help and reporting": {
--      "localizations": {
--        "fr": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Aide et signalement"
++          }
++        }
++      }
++    },
 +    "Check the cable, the SFP+ module or DAC, and the switch port." : {
 +      "localizations" : {
 +        "de" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Prüfe das Kabel, das SFP+-Modul bzw. DAC und den Switch-Port."
-           }
-         },
--        "de": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Hilfe und Fehlerberichte"
++          }
++        },
 +        "es" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Comprueba el cable, el módulo SFP+ o DAC y el puerto del switch."
-           }
-         },
--        "es": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Ayuda e informes"
++          }
++        },
 +        "fr" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Vérifiez le câble, le module SFP+ ou DAC, et le port du switch."
-           }
-         },
--        "it": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Aiuto e segnalazioni"
++          }
++        },
 +        "it" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Controlla il cavo, il modulo SFP+ o DAC e la porta dello switch."
-           }
-         },
--        "ja": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "ヘルプと報告"
++          }
++        },
 +        "ja" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "ケーブル、SFP+ モジュールまたは DAC、スイッチのポートを確認してください。"
-           }
-         },
--        "zh-Hans": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "帮助与反馈"
++          }
++        },
 +        "zh-Hans" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "请检查线缆、SFP+ 模块或 DAC，以及交换机端口。"
-           }
-         }
-       }
-     },
--    "Remove driver…": {
--      "localizations": {
--        "fr": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Retirer le pilote…"
++          }
++        }
++      }
++    },
 +    "Checking…" : {
 +      "localizations" : {
 +        "de" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Wird geprüft …"
-           }
-         },
--        "de": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Treiber entfernen …"
++          }
++        },
 +        "es" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Comprobando…"
-           }
-         },
--        "es": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Quitar el controlador…"
++          }
++        },
 +        "fr" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Vérification…"
-           }
-         },
--        "it": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Rimuovi driver…"
++          }
++        },
 +        "it" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Verifica in corso…"
-           }
-         },
--        "ja": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "ドライバを削除…"
++          }
++        },
 +        "ja" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "確認中…"
-           }
-         },
--        "zh-Hans": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "移除驱动…"
++          }
++        },
 +        "zh-Hans" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "正在检查…"
-           }
-         }
-       }
-     },
--    "Driver": {
--      "localizations": {
--        "fr": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Pilote"
++          }
++        }
++      }
++    },
 +    "Close" : {
 +      "localizations" : {
 +        "de" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Schließen"
-           }
-         },
--        "de": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Treiber"
++          }
++        },
 +        "es" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Cerrar"
-           }
-         },
--        "es": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Controlador"
++          }
++        },
 +        "fr" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Fermer"
-           }
-         },
--        "it": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Driver"
++          }
++        },
 +        "it" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Chiudi"
-           }
-         },
--        "ja": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "ドライバ"
++          }
++        },
 +        "ja" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "閉じる"
-           }
-         },
--        "zh-Hans": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "驱动"
++          }
++        },
 +        "zh-Hans" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "关闭"
-           }
-         }
-       }
-     },
--    "Checking…": {
--      "localizations": {
--        "fr": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Vérification…"
++          }
++        }
++      }
++    },
 +    "Configure it like any Ethernet port in System Settings › Network." : {
 +      "localizations" : {
 +        "de" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Konfiguriere sie wie jeden Ethernet-Anschluss unter Systemeinstellungen › Netzwerk."
-           }
-         },
--        "de": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Wird geprüft …"
++          }
++        },
 +        "es" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Configúrala como cualquier puerto Ethernet en Ajustes del Sistema › Red."
-           }
-         },
--        "es": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Comprobando…"
++          }
++        },
 +        "fr" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Configurez-la comme n'importe quel port Ethernet dans Réglages Système › Réseau."
-           }
-         },
--        "it": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Verifica in corso…"
++          }
++        },
 +        "it" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Configurala come qualsiasi porta Ethernet in Impostazioni di Sistema › Rete."
-           }
-         },
--        "ja": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "確認中…"
++          }
++        },
 +        "ja" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "システム設定 › ネットワークで、通常の Ethernet ポートと同じように設定してください。"
-           }
-         },
--        "zh-Hans": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "正在检查…"
++          }
++        },
 +        "zh-Hans" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "在系统设置 › 网络中像普通以太网端口一样进行配置。"
-           }
-         }
-       }
-     },
--    "Installing…": {
--      "localizations": {
--        "fr": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Installation…"
++          }
++        }
++      }
++    },
 +    "Connect a compatible adapter to view its status." : {
 +      "localizations" : {
 +        "de" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Schließe einen kompatiblen Adapter an, um seinen Status anzuzeigen."
-           }
-         },
--        "de": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Wird installiert …"
++          }
++        },
 +        "es" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Conecta un adaptador compatible para consultar su estado."
-           }
-         },
--        "es": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Instalando…"
++          }
++        },
 +        "fr" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Connectez un adaptateur compatible pour afficher son état."
-           }
-         },
--        "it": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Installazione…"
++          }
++        },
 +        "it" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Collega un adattatore compatibile per visualizzarne lo stato."
-           }
-         },
--        "ja": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "インストール中…"
++          }
++        },
 +        "ja" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "対応するアダプターを接続すると、状態を確認できます。"
-           }
-         },
--        "zh-Hans": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "正在安装…"
++          }
++        },
 +        "zh-Hans" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "连接兼容的适配器即可查看其状态。"
-           }
-         }
-       }
-     },
--    "Driver needs your approval": {
--      "localizations": {
--        "fr": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Le pilote attend votre autorisation"
++          }
++        }
++      }
++    },
 +    "Connected via %@, driver attached." : {
 +      "localizations" : {
 +        "de" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Verbunden über %@, Treiber aktiv."
-           }
-         },
--        "de": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Der Treiber benötigt deine Zustimmung"
++          }
++        },
 +        "es" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Conectada por %@, controlador activo."
-           }
-         },
--        "es": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "El controlador necesita tu autorización"
++          }
++        },
 +        "fr" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Branchée en %@, pilote actif."
-           }
-         },
--        "it": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Il driver richiede la tua autorizzazione"
++          }
++        },
 +        "it" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Collegata via %@, driver attivo."
-           }
-         },
--        "ja": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "ドライバの許可が必要です"
++          }
++        },
 +        "ja" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "%@ で接続、ドライバは動作中。"
-           }
-         },
--        "zh-Hans": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "驱动需要你的允许"
++          }
++        },
 +        "zh-Hans" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "通过 %@ 连接，驱动已加载。"
-           }
-         }
-       }
-     },
--    "macOS asks you to allow it once. In System Settings, turn on the switch next to **RTL8127App**, then come back here.": {
--      "localizations": {
--        "fr": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "macOS demande votre accord une seule fois. Dans Réglages Système, activez l'interrupteur à côté de **RTL8127App**, puis revenez ici."
++          }
++        }
++      }
++    },
 +    "Connected via %@, handled by the macOS driver." : {
 +      "localizations" : {
 +        "de" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Verbunden über %@, vom Treiber von macOS gesteuert."
-           }
-         },
--        "de": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "macOS fragt einmalig um Erlaubnis. Aktiviere in den Systemeinstellungen den Schalter neben **RTL8127App** und komm dann hierher zurück."
++          }
++        },
 +        "es" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Conectada por %@, gestionada por el controlador de macOS."
-           }
-         },
--        "es": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "macOS pide tu permiso una sola vez. En Ajustes del Sistema, activa el interruptor junto a **RTL8127App** y vuelve aquí."
++          }
++        },
 +        "fr" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Branchée en %@, gérée par le pilote de macOS."
-           }
-         },
--        "it": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "macOS chiede il permesso una sola volta. In Impostazioni di Sistema, attiva l'interruttore accanto a **RTL8127App**, poi torna qui."
++          }
++        },
 +        "it" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Collegata via %@, gestita dal driver di macOS."
-           }
-         },
--        "ja": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "macOS が一度だけ許可を求めます。システム設定で **RTL8127App** の横のスイッチをオンにして、ここに戻ってください。"
++          }
++        },
 +        "ja" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "%@ で接続、macOS のドライバが制御中。"
-           }
-         },
--        "zh-Hans": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "macOS 只会询问一次。请在系统设置中打开 **RTL8127App** 旁边的开关，然后回到这里。"
++          }
++        },
 +        "zh-Hans" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "通过 %@ 连接，由 macOS 驱动管理。"
-           }
-         }
-       }
-     },
--    "Open System Settings": {
--      "localizations": {
--        "fr": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Ouvrir Réglages Système"
++          }
++        }
++      }
++    },
 +    "Connected via %@, held by the macOS driver. Unplug and replug the card to switch to this driver." : {
 +      "localizations" : {
 +        "de" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Verbunden über %@, vom Treiber von macOS belegt. Stecken Sie die Karte ab und wieder an, um zu diesem Treiber zu wechseln."
-           }
-         },
--        "de": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Systemeinstellungen öffnen"
++          }
++        },
 +        "es" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Conectada por %@, retenida por el controlador de macOS. Desconecte y vuelva a conectar la tarjeta para cambiar a este controlador."
-           }
-         },
--        "es": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Abrir Ajustes del Sistema"
++          }
++        },
 +        "fr" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Branchée en %@, tenue par le pilote de macOS. Débranchez et rebranchez la carte pour passer à ce pilote."
-           }
-         },
--        "it": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Apri Impostazioni di Sistema"
++          }
++        },
 +        "it" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Collegata via %@, tenuta dal driver di macOS. Scollega e ricollega la scheda per passare a questo driver."
-           }
-         },
--        "ja": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "システム設定を開く"
++          }
++        },
 +        "ja" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "%@ で接続、macOS のドライバが保持しています。このドライバに切り替えるにはカードを抜き差ししてください。"
-           }
-         },
--        "zh-Hans": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "打开系统设置"
++          }
++        },
 +        "zh-Hans" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "通过 %@ 连接，当前由 macOS 驱动占用。请拔插一次网卡以切换到本驱动。"
-           }
-         }
-       }
-     },
--    "Driver installed": {
--      "localizations": {
--        "fr": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Pilote installé"
++          }
++        }
++      }
++    },
 +    "Connected via %@, still attached to this driver. Unplug and replug the card so macOS takes it over." : {
 +      "localizations" : {
 +        "de" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Verbunden über %@, noch an diesen Treiber gebunden. Ziehen Sie die Karte ab und stecken Sie sie wieder ein, damit macOS sie übernimmt."
-           }
-         },
--        "de": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Treiber installiert"
++          }
++        },
 +        "es" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Conectada por %@, aún vinculada a este controlador. Desconecte y vuelva a conectar la tarjeta para que macOS la gestione."
-           }
-         },
--        "es": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Controlador instalado"
++          }
++        },
 +        "fr" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Branchée en %@, encore rattachée à ce pilote. Débranchez et rebranchez la carte pour que macOS la prenne en charge."
-           }
-         },
--        "it": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Driver installato"
++          }
++        },
 +        "it" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Collegata via %@, ancora legata a questo driver. Scollega e ricollega la scheda perché macOS la prenda in carico."
-           }
-         },
--        "ja": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "ドライバはインストール済み"
++          }
++        },
 +        "ja" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "%@ で接続、まだこのドライバに接続されています。macOS に切り替えるにはカードを抜き差ししてください。"
-           }
-         },
--        "zh-Hans": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "驱动已安装"
++          }
++        },
 +        "zh-Hans" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "通过 %@ 连接，仍由本驱动管理。请拔下并重新插入网卡，以便由 macOS 接管。"
-           }
-         }
-       }
-     },
--    "Loads automatically whenever a supported card is connected.": {
--      "localizations": {
--        "fr": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Se charge automatiquement dès qu'une carte compatible est branchée."
++          }
++        }
++      }
++    },
 +    "Connected via %@. Driver not attached yet — this can take a few seconds. If it stays like this, unplug and replug the card." : {
 +      "localizations" : {
 +        "de" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Verbunden über %@. Der Treiber ist noch nicht verbunden, das kann einige Sekunden dauern. Falls sich nichts ändert, Karte ab- und wieder anstecken."
-           }
-         },
--        "de": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Wird automatisch geladen, sobald eine unterstützte Karte angeschlossen ist."
++          }
++        },
 +        "es" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Conectada por %@. El controlador aún no está asociado; puede tardar unos segundos. Si no cambia, desconecta y vuelve a conectar la tarjeta."
-           }
-         },
--        "es": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Se carga automáticamente cuando se conecta una tarjeta compatible."
++          }
++        },
 +        "fr" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Branchée en %@. Le pilote n'est pas encore attaché, cela peut prendre quelques secondes. Si rien ne change, débranchez et rebranchez la carte."
-           }
-         },
--        "it": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Si carica automaticamente quando viene collegata una scheda supportata."
++          }
++        },
 +        "it" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Collegata via %@. Il driver non è ancora collegato, può richiedere qualche secondo. Se non cambia nulla, scollega e ricollega la scheda."
-           }
-         },
--        "ja": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "対応カードを接続すると自動的に読み込まれます。"
++          }
++        },
 +        "ja" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "%@ で接続。ドライバはまだ接続されていません。数秒かかることがあります。変わらない場合はカードを抜き差ししてください。"
-           }
-         },
--        "zh-Hans": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "连接受支持的网卡时会自动加载。"
++          }
++        },
 +        "zh-Hans" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "通过 %@ 连接。驱动尚未加载，可能需要几秒钟。如果一直如此，请拔下并重新插入网卡。"
-           }
-         }
-       }
-     },
--    "Restart required": {
--      "localizations": {
--        "fr": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Redémarrage nécessaire"
++          }
++        }
++      }
++    },
 +    "Connected via %@. Finish the driver installation above." : {
 +      "localizations" : {
 +        "de" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Verbunden über %@. Schließe zuerst die Treiberinstallation oben ab."
-           }
-         },
--        "de": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Neustart erforderlich"
++          }
++        },
 +        "es" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Conectada por %@. Termina primero la instalación del controlador."
-           }
-         },
--        "es": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Es necesario reiniciar"
++          }
++        },
 +        "fr" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Branchée en %@. Terminez d'abord l'installation du pilote ci-dessus."
-           }
-         },
--        "it": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Riavvio necessario"
++          }
++        },
 +        "it" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Collegata via %@. Completa prima l'installazione del driver qui sopra."
-           }
-         },
--        "ja": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "再起動が必要です"
++          }
++        },
 +        "ja" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "%@ で接続。先に上のドライバのインストールを完了してください。"
-           }
-         },
--        "zh-Hans": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "需要重新启动"
++          }
++        },
 +        "zh-Hans" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "通过 %@ 连接。请先完成上方的驱动安装。"
-           }
-         }
-       }
-     },
--    "The driver will be active after you restart your Mac.": {
--      "localizations": {
--        "fr": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Le pilote sera actif après le redémarrage du Mac."
++          }
++        }
++      }
++    },
 +    "Copy" : {
 +      "localizations" : {
 +        "de" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Kopieren"
-           }
-         },
--        "de": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Der Treiber ist nach dem Neustart des Mac aktiv."
++          }
++        },
 +        "es" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Copiar"
-           }
-         },
--        "es": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "El controlador estará activo tras reiniciar el Mac."
++          }
++        },
 +        "fr" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Copier"
-           }
-         },
--        "it": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Il driver sarà attivo dopo il riavvio del Mac."
++          }
++        },
 +        "it" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Copia"
-           }
-         },
--        "ja": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Mac を再起動するとドライバが有効になります。"
++          }
++        },
 +        "ja" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "コピー"
-           }
-         },
--        "zh-Hans": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "重新启动 Mac 后驱动即可生效。"
++          }
++        },
 +        "zh-Hans" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "复制"
-           }
-         }
-       }
-     },
--    "Installation failed": {
--      "localizations": {
--        "fr": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Échec de l'installation"
++          }
++        }
++      }
++    },
 +    "Cycle device path format" : {
 +      "localizations" : {
 +        "de" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Format des Gerätepfads wechseln"
-           }
-         },
--        "de": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Installation fehlgeschlagen"
++          }
++        },
 +        "es" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Cambiar el formato de la ruta del dispositivo"
-           }
-         },
--        "es": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Error de instalación"
++          }
++        },
 +        "fr" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Changer le format du chemin du périphérique"
-           }
-         },
--        "it": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Installazione non riuscita"
++          }
++        },
 +        "it" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Cambia il formato del percorso del dispositivo"
-           }
-         },
--        "ja": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "インストールに失敗しました"
++          }
++        },
 +        "ja" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "デバイスパスの形式を切り替え"
-           }
-         },
--        "zh-Hans": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "安装失败"
++          }
++        },
 +        "zh-Hans" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "切换设备路径格式"
-           }
-         }
-       }
-     },
--    "Try again": {
--      "localizations": {
--        "fr": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Réessayer"
++          }
++        }
++      }
++    },
 +    "Details" : {
 +      "localizations" : {
 +        "de" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Details"
-           }
-         },
--        "de": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Erneut versuchen"
++          }
++        },
 +        "es" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Detalles"
-           }
-         },
--        "es": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Reintentar"
++          }
++        },
 +        "fr" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Détails"
-           }
-         },
--        "it": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Riprova"
++          }
++        },
 +        "it" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Dettagli"
-           }
-         },
--        "ja": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "再試行"
++          }
++        },
 +        "ja" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "詳細"
-           }
-         },
--        "zh-Hans": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "重试"
++          }
++        },
 +        "zh-Hans" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "详细信息"
-           }
-         }
-       }
-     },
--    "%@ detected": {
--      "localizations": {
--        "fr": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "%@ détectée"
++          }
++        }
++      }
++    },
 +    "Device ID" : {
 +      "localizations" : {
 +        "de" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Geräte-ID"
-           }
-         },
--        "de": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "%@ erkannt"
++          }
++        },
 +        "es" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "ID del dispositivo"
-           }
-         },
--        "es": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "%@ detectada"
++          }
++        },
 +        "fr" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "ID du périphérique"
-           }
-         },
--        "it": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "%@ rilevata"
++          }
++        },
 +        "it" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "ID dispositivo"
-           }
-         },
--        "ja": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "%@ を検出"
++          }
++        },
 +        "ja" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "デバイスID"
-           }
-         },
--        "zh-Hans": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "检测到 %@"
++          }
++        },
 +        "zh-Hans" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "设备 ID"
-           }
-         }
-       }
-     },
--    "Connected via %@, driver attached.": {
--      "localizations": {
--        "fr": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Branchée en %@, pilote actif."
++          }
++        }
++      }
++    },
 +    "Driver" : {
 +      "localizations" : {
 +        "de" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Treiber"
-           }
-         },
--        "de": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Verbunden über %@, Treiber aktiv."
++          }
++        },
 +        "es" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Controlador"
-           }
-         },
--        "es": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Conectada por %@, controlador activo."
++          }
++        },
 +        "fr" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Pilote"
-           }
-         },
--        "it": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Collegata via %@, driver attivo."
++          }
++        },
 +        "it" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Driver"
-           }
-         },
--        "ja": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "%@ で接続、ドライバは動作中。"
++          }
++        },
 +        "ja" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "ドライバ"
-           }
-         },
--        "zh-Hans": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "通过 %@ 连接，驱动已加载。"
++          }
++        },
 +        "zh-Hans" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "驱动"
-           }
-         }
-       }
-     },
--    "Connected via %@. Driver not attached yet — this can take a few seconds. If it stays like this, unplug and replug the card.": {
--      "localizations": {
--        "fr": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Branchée en %@. Le pilote n'est pas encore attaché, cela peut prendre quelques secondes. Si rien ne change, débranchez et rebranchez la carte."
++          }
++        }
++      }
++    },
 +    "Driver installed" : {
 +      "localizations" : {
 +        "de" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Treiber installiert"
-           }
-         },
--        "de": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Verbunden über %@. Der Treiber ist noch nicht verbunden, das kann einige Sekunden dauern. Falls sich nichts ändert, Karte ab- und wieder anstecken."
++          }
++        },
 +        "es" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Controlador instalado"
-           }
-         },
--        "es": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Conectada por %@. El controlador aún no está asociado; puede tardar unos segundos. Si no cambia, desconecta y vuelve a conectar la tarjeta."
++          }
++        },
 +        "fr" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Pilote installé"
-           }
-         },
--        "it": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Collegata via %@. Il driver non è ancora collegato, può richiedere qualche secondo. Se non cambia nulla, scollega e ricollega la scheda."
++          }
++        },
 +        "it" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Driver installato"
-           }
-         },
--        "ja": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "%@ で接続。ドライバはまだ接続されていません。数秒かかることがあります。変わらない場合はカードを抜き差ししてください。"
++          }
++        },
 +        "ja" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "ドライバはインストール済み"
-           }
-         },
--        "zh-Hans": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "通过 %@ 连接。驱动尚未加载，可能需要几秒钟。如果一直如此，请拔下并重新插入网卡。"
++          }
++        },
 +        "zh-Hans" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "驱动已安装"
-           }
-         }
-       }
-     },
--    "Connected via %@. Finish the driver installation above.": {
--      "localizations": {
--        "fr": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Branchée en %@. Terminez d'abord l'installation du pilote ci-dessus."
++          }
++        }
++      }
++    },
 +    "Driver installed - version mismatch" : {
 +      "localizations" : {
 +        "de" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Treiber installiert – abweichende Version"
-           }
-         },
--        "de": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Verbunden über %@. Schließe zuerst die Treiberinstallation oben ab."
++          }
++        },
 +        "es" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Controlador instalado - las versiones no coinciden"
-           }
-         },
--        "es": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Conectada por %@. Termina primero la instalación del controlador."
++          }
++        },
 +        "fr" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Pilote installé – versions différentes"
-           }
-         },
--        "it": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Collegata via %@. Completa prima l'installazione del driver qui sopra."
++          }
++        },
 +        "it" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Driver installato - le versioni non corrispondono"
-           }
-         },
--        "ja": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "%@ で接続。先に上のドライバのインストールを完了してください。"
++          }
++        },
 +        "ja" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "ドライバはインストール済みですが、バージョンが一致しません"
-           }
-         },
--        "zh-Hans": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "通过 %@ 连接。请先完成上方的驱动安装。"
++          }
++        },
 +        "zh-Hans" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "驱动程序已安装 - 版本不一致"
-           }
-         }
-       }
-     },
--    "No card detected": {
--      "localizations": {
--        "fr": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Aucune carte détectée"
++          }
++        }
++      }
++    },
 +    "Driver needs your approval" : {
 +      "localizations" : {
 +        "de" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Der Treiber benötigt deine Zustimmung"
-           }
-         },
--        "de": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Keine Karte erkannt"
++          }
++        },
 +        "es" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "El controlador necesita tu autorización"
-           }
-         },
--        "es": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "No se detecta ninguna tarjeta"
++          }
++        },
 +        "fr" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Le pilote attend votre autorisation"
-           }
-         },
--        "it": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Nessuna scheda rilevata"
++          }
++        },
 +        "it" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Il driver richiede la tua autorizzazione"
-           }
-         },
--        "ja": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "カードが見つかりません"
++          }
++        },
 +        "ja" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "ドライバの許可が必要です"
-           }
-         },
--        "zh-Hans": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "未检测到网卡"
++          }
++        },
 +        "zh-Hans" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "驱动需要你的允许"
-           }
-         }
-       }
-     },
--    "Plug in the card (or the Thunderbolt enclosure holding it). It will show up here automatically.": {
--      "localizations": {
--        "fr": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Branchez la carte (ou le boîtier Thunderbolt qui la contient). Elle apparaîtra ici automatiquement."
++          }
++        }
++      }
++    },
 +    "Driver not installed" : {
 +      "localizations" : {
 +        "de" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Treiber nicht installiert"
-           }
-         },
--        "de": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Schließe die Karte an (oder das Thunderbolt-Gehäuse, in dem sie steckt). Sie erscheint hier automatisch."
++          }
++        },
 +        "es" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Controlador sin instalar"
-           }
-         },
--        "es": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Conecta la tarjeta (o la caja Thunderbolt que la contiene). Aparecerá aquí automáticamente."
++          }
++        },
 +        "fr" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Pilote non installé"
-           }
-         },
--        "it": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Collega la scheda (o il box Thunderbolt che la contiene). Comparirà qui automaticamente."
++          }
++        },
 +        "it" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Driver non installato"
-           }
-         },
--        "ja": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "カード（またはカードを収めた Thunderbolt エンクロージャ）を接続してください。ここに自動的に表示されます。"
++          }
++        },
 +        "ja" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "ドライバがインストールされていません"
-           }
-         },
--        "zh-Hans": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "请插入网卡（或装有网卡的雷雳扩展盒），它会自动显示在这里。"
++          }
++        },
 +        "zh-Hans" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "驱动程序未安装"
-           }
-         }
-       }
-     },
--    "Link up": {
--      "localizations": {
--        "fr": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Lien établi"
++          }
++        }
++      }
++    },
 +    "Edit" : {
 +      "localizations" : {
 +        "de" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Bearbeiten"
-           }
-         },
--        "de": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Verbindung aktiv"
++          }
++        },
 +        "es" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Editar"
-           }
-         },
--        "es": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Enlace activo"
++          }
++        },
 +        "fr" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Modifier"
-           }
-         },
--        "it": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Collegamento attivo"
++          }
++        },
 +        "it" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Modifica"
-           }
-         },
--        "ja": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "リンク確立"
++          }
++        },
 +        "ja" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "編集"
-           }
-         },
--        "zh-Hans": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "链路已连接"
++          }
++        },
 +        "zh-Hans" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "编辑"
-           }
-         }
-       }
-     },
--    "No link": {
--      "localizations": {
--        "fr": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Pas de lien"
++          }
++        }
++      }
++    },
 +    "Help and reporting" : {
 +      "localizations" : {
 +        "de" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Hilfe und Fehlerberichte"
-           }
-         },
--        "de": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Keine Verbindung"
++          }
++        },
 +        "es" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Ayuda e informes"
-           }
-         },
--        "es": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Sin enlace"
++          }
++        },
 +        "fr" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Aide et signalement"
-           }
-         },
--        "it": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Nessun collegamento"
++          }
++        },
 +        "it" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Aiuto e segnalazioni"
-           }
-         },
--        "ja": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "リンクなし"
++          }
++        },
 +        "ja" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "ヘルプと報告"
-           }
-         },
--        "zh-Hans": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "无链路"
++          }
++        },
 +        "zh-Hans" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "帮助与反馈"
-           }
-         }
-       }
-     },
--    "Configure it like any Ethernet port in System Settings › Network.": {
--      "localizations": {
--        "fr": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Configurez-la comme n'importe quel port Ethernet dans Réglages Système › Réseau."
++          }
++        }
++      }
++    },
 +    "Include this interface in driver check on login" : {
 +      "localizations" : {
 +        "de" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Diese Schnittstelle in die Treiberprüfung bei der Anmeldung einbeziehen"
-           }
-         },
--        "de": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Konfiguriere sie wie jeden Ethernet-Anschluss unter Systemeinstellungen › Netzwerk."
++          }
++        },
 +        "es" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Incluir esta interfaz en la comprobación del controlador al iniciar sesión"
-           }
-         },
--        "es": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Configúrala como cualquier puerto Ethernet en Ajustes del Sistema › Red."
++          }
++        },
 +        "fr" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Inclure cette interface dans la vérification du pilote à la connexion"
-           }
-         },
--        "it": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Configurala come qualsiasi porta Ethernet in Impostazioni di Sistema › Rete."
++          }
++        },
 +        "it" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Includi questa interfaccia nella verifica del driver all’accesso"
-           }
-         },
--        "ja": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "システム設定 › ネットワークで、通常の Ethernet ポートと同じように設定してください。"
++          }
++        },
 +        "ja" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "ログイン時のドライバ確認にこのインターフェイスを含める"
-           }
-         },
--        "zh-Hans": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "在系统设置 › 网络中像普通以太网端口一样进行配置。"
++          }
++        },
 +        "zh-Hans" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "将此接口纳入登录时的驱动程序检查"
-           }
-         }
-       }
-     },
--    "Check the cable, the SFP+ module or DAC, and the switch port.": {
--      "localizations": {
--        "fr": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Vérifiez le câble, le module SFP+ ou DAC, et le port du switch."
++          }
++        }
++      }
++    },
 +    "Installation failed" : {
 +      "localizations" : {
 +        "de" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Installation fehlgeschlagen"
-           }
-         },
--        "de": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Prüfe das Kabel, das SFP+-Modul bzw. DAC und den Switch-Port."
++          }
++        },
 +        "es" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Error de instalación"
-           }
-         },
--        "es": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Comprueba el cable, el módulo SFP+ o DAC y el puerto del switch."
++          }
++        },
 +        "fr" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Échec de l'installation"
-           }
-         },
--        "it": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Controlla il cavo, il modulo SFP+ o DAC e la porta dello switch."
++          }
++        },
 +        "it" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Installazione non riuscita"
-           }
-         },
--        "ja": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "ケーブル、SFP+ モジュールまたは DAC、スイッチのポートを確認してください。"
++          }
++        },
 +        "ja" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "インストールに失敗しました"
-           }
-         },
--        "zh-Hans": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "请检查线缆、SFP+ 模块或 DAC，以及交换机端口。"
++          }
++        },
 +        "zh-Hans" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "安装失败"
-           }
-         }
-       }
-     },
--    "Network": {
--      "localizations": {
--        "fr": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Réseau"
++          }
++        }
++      }
++    },
 +    "Installing…" : {
 +      "localizations" : {
 +        "de" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Wird installiert …"
-           }
-         },
--        "de": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Netzwerk"
++          }
++        },
 +        "es" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Instalando…"
-           }
-         },
--        "es": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Red"
++          }
++        },
 +        "fr" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Installation…"
-           }
-         },
--        "it": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Rete"
++          }
++        },
 +        "it" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Installazione…"
-           }
-         },
--        "ja": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "ネットワーク"
++          }
++        },
 +        "ja" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "インストール中…"
-           }
-         },
--        "zh-Hans": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "网络"
++          }
++        },
 +        "zh-Hans" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "正在安装…"
-           }
-         }
-       }
-     },
--    "%lld Gbit/s": {
--      "shouldTranslate": false
++          }
++        }
++      }
++    },
 +    "Interface unavailable" : {
 +      "localizations" : {
 +        "de" : {
@@ -1962,9 +1330,7 @@ index 3c816c9..3748874 100644
 +          }
 +        }
 +      }
-     },
--    "%lld Mbit/s": {
--      "shouldTranslate": false
++    },
 +    "Launch at Login" : {
 +      "localizations" : {
 +        "de" : {
@@ -2004,9 +1370,7 @@ index 3c816c9..3748874 100644
 +          }
 +        }
 +      }
-     },
--    "· %@": {
--      "shouldTranslate": false
++    },
 +    "Link Options" : {
 +      "localizations" : {
 +        "de" : {
@@ -2123,6 +1487,46 @@ index 3c816c9..3748874 100644
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "驱动连接到网卡后将显示链路状态。"
++          }
++        }
++      }
++    },
++    "Link status unavailable" : {
++      "localizations" : {
++        "de" : {
++          "stringUnit" : {
++            "state" : "translated",
++            "value" : "Verbindungsstatus nicht verfügbar"
++          }
++        },
++        "es" : {
++          "stringUnit" : {
++            "state" : "translated",
++            "value" : "Estado del enlace no disponible"
++          }
++        },
++        "fr" : {
++          "stringUnit" : {
++            "state" : "translated",
++            "value" : "État de la liaison indisponible"
++          }
++        },
++        "it" : {
++          "stringUnit" : {
++            "state" : "translated",
++            "value" : "Stato del collegamento non disponibile"
++          }
++        },
++        "ja" : {
++          "stringUnit" : {
++            "state" : "translated",
++            "value" : "リンク状態を取得できません"
++          }
++        },
++        "zh-Hans" : {
++          "stringUnit" : {
++            "state" : "translated",
++            "value" : "链路状态不可用"
 +          }
 +        }
 +      }
@@ -2253,960 +1657,1712 @@ index 3c816c9..3748874 100644
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "macOS fragt einmalig um Erlaubnis. Aktiviere in den Systemeinstellungen den Schalter neben **RTL8127App** und komm dann hierher zurück."
-+          }
-+        },
+           }
+         },
+-        "de": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Realtek RTL8127 / RTL8127ATF (SFP+), RTL8126 und RTL8125 Netzwerkkarten."
 +        "es" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "macOS pide tu permiso una sola vez. En Ajustes del Sistema, activa el interruptor junto a **RTL8127App** y vuelve aquí."
-+          }
-+        },
+           }
+         },
+-        "es": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Tarjetas de red Realtek RTL8127 / RTL8127ATF (SFP+), RTL8126 y RTL8125."
 +        "fr" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "macOS demande votre accord une seule fois. Dans Réglages Système, activez l'interrupteur à côté de **RTL8127App**, puis revenez ici."
-+          }
-+        },
+           }
+         },
+-        "it": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Schede di rete Realtek RTL8127 / RTL8127ATF (SFP+), RTL8126 e RTL8125."
 +        "it" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "macOS chiede il permesso una sola volta. In Impostazioni di Sistema, attiva l'interruttore accanto a **RTL8127App**, poi torna qui."
-+          }
-+        },
+           }
+         },
+-        "ja": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Realtek RTL8127 / RTL8127ATF (SFP+)、RTL8126、RTL8125 ネットワークカード。"
 +        "ja" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "macOS が一度だけ許可を求めます。システム設定で **RTL8127App** の横のスイッチをオンにして、ここに戻ってください。"
-+          }
-+        },
+           }
+         },
+-        "zh-Hans": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Realtek RTL8127 / RTL8127ATF (SFP+)、RTL8126 和 RTL8125 网卡。"
 +        "zh-Hans" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "macOS 只会询问一次。请在系统设置中打开 **RTL8127App** 旁边的开关，然后回到这里。"
-+          }
-+        }
-+      }
-+    },
+           }
+         }
+       }
+     },
+-    "Help and reporting": {
+-      "localizations": {
+-        "fr": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Aide et signalement"
 +    "macOS includes a driver for this card" : {
 +      "localizations" : {
 +        "de" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "macOS enthält einen Treiber für diese Karte"
-+          }
-+        },
+           }
+         },
+-        "de": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Hilfe und Fehlerberichte"
 +        "es" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "macOS incluye un controlador para esta tarjeta"
-+          }
-+        },
+           }
+         },
+-        "es": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Ayuda e informes"
 +        "fr" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "macOS inclut un pilote pour cette carte"
-+          }
-+        },
+           }
+         },
+-        "it": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Aiuto e segnalazioni"
 +        "it" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "macOS include un driver per questa scheda"
-+          }
-+        },
+           }
+         },
+-        "ja": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "ヘルプと報告"
 +        "ja" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "macOS にこのカード用ドライバが含まれています"
-+          }
-+        },
+           }
+         },
+-        "zh-Hans": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "帮助与反馈"
 +        "zh-Hans" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "macOS 自带此网卡的驱动"
-+          }
-+        }
-+      }
-+    },
+           }
+         }
+       }
+     },
+-    "Remove driver…": {
+-      "localizations": {
+-        "fr": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Retirer le pilote…"
 +    "macOS only installs drivers from apps located in the Applications folder." : {
 +      "localizations" : {
 +        "de" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "macOS installiert Treiber nur aus Apps im Programme-Ordner."
-+          }
-+        },
+           }
+         },
+-        "de": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Treiber entfernen …"
 +        "es" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "macOS solo instala controladores desde apps situadas en la carpeta Aplicaciones."
-+          }
-+        },
+           }
+         },
+-        "es": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Quitar el controlador…"
 +        "fr" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "macOS n'installe les pilotes que depuis une app située dans le dossier Applications."
-+          }
-+        },
+           }
+         },
+-        "it": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Rimuovi driver…"
 +        "it" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "macOS installa i driver solo da app che si trovano nella cartella Applicazioni."
-+          }
-+        },
+           }
+         },
+-        "ja": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "ドライバを削除…"
 +        "ja" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "macOS はアプリケーションフォルダ内のアプリからのみドライバをインストールします。"
-+          }
-+        },
+           }
+         },
+-        "zh-Hans": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "移除驱动…"
 +        "zh-Hans" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "macOS 只会从“应用程序”文件夹中的应用安装驱动。"
-+          }
-+        }
-+      }
-+    },
+           }
+         }
+       }
+     },
+-    "Driver": {
+-      "localizations": {
+-        "fr": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Pilote"
 +    "Menu Bar Item" : {
 +      "localizations" : {
 +        "de" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Menüleistensymbol"
-+          }
-+        },
+           }
+         },
+-        "de": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Treiber"
 +        "es" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Ítem de la barra de menús"
-+          }
-+        },
+           }
+         },
+-        "es": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Controlador"
 +        "fr" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Icône dans la barre des menus"
-+          }
-+        },
+           }
+         },
+-        "it": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Driver"
 +        "it" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Elemento della barra dei menu"
-+          }
-+        },
+           }
+         },
+-        "ja": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "ドライバ"
 +        "ja" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "メニューバー項目"
-+          }
-+        },
+           }
+         },
+-        "zh-Hans": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "驱动"
 +        "zh-Hans" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "菜单栏项目"
-+          }
-+        }
-+      }
-+    },
+           }
+         }
+       }
+     },
+-    "Checking…": {
+-      "localizations": {
+-        "fr": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Vérification…"
 +    "Minimize" : {
 +      "localizations" : {
 +        "de" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Minimieren"
-+          }
-+        },
+           }
+         },
+-        "de": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Wird geprüft …"
 +        "es" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Minimizar"
-+          }
-+        },
+           }
+         },
+-        "es": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Comprobando…"
 +        "fr" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Réduire"
-+          }
-+        },
+           }
+         },
+-        "it": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Verifica in corso…"
 +        "it" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Contrai"
-+          }
-+        },
+           }
+         },
+-        "ja": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "確認中…"
 +        "ja" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "しまう"
-+          }
-+        },
+           }
+         },
+-        "zh-Hans": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "正在检查…"
 +        "zh-Hans" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "最小化"
-+          }
-+        }
-+      }
-+    },
+           }
+         }
+       }
+     },
+-    "Installing…": {
+-      "localizations": {
+-        "fr": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Installation…"
 +    "Move this app to Applications" : {
 +      "localizations" : {
 +        "de" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Verschiebe diese App in den Programme-Ordner"
-+          }
-+        },
+           }
+         },
+-        "de": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Wird installiert …"
 +        "es" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Mueve esta app a Aplicaciones"
-+          }
-+        },
+           }
+         },
+-        "es": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Instalando…"
 +        "fr" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Déplacez cette app dans Applications"
-+          }
-+        },
+           }
+         },
+-        "it": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Installazione…"
 +        "it" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Sposta questa app in Applicazioni"
-+          }
-+        },
+           }
+         },
+-        "ja": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "インストール中…"
 +        "ja" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "このアプリをアプリケーションフォルダに移動してください"
-+          }
-+        },
+           }
+         },
+-        "zh-Hans": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "正在安装…"
 +        "zh-Hans" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "请将此应用移到“应用程序”文件夹"
-+          }
-+        }
-+      }
-+    },
+           }
+         }
+       }
+     },
+-    "Driver needs your approval": {
+-      "localizations": {
+-        "fr": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Le pilote attend votre autorisation"
 +    "Move to Applications" : {
 +      "localizations" : {
 +        "de" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "In Programme verschieben"
-+          }
-+        },
+           }
+         },
+-        "de": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Der Treiber benötigt deine Zustimmung"
 +        "es" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Mover a Aplicaciones"
-+          }
-+        },
+           }
+         },
+-        "es": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "El controlador necesita tu autorización"
 +        "fr" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Déplacer dans Applications"
-+          }
-+        },
+           }
+         },
+-        "it": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Il driver richiede la tua autorizzazione"
 +        "it" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Sposta in Applicazioni"
-+          }
-+        },
+           }
+         },
+-        "ja": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "ドライバの許可が必要です"
 +        "ja" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "アプリケーションに移動"
-+          }
-+        },
+           }
+         },
+-        "zh-Hans": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "驱动需要你的允许"
 +        "zh-Hans" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "移到“应用程序”"
-+          }
-+        }
-+      }
-+    },
+           }
+         }
+       }
+     },
+-    "macOS asks you to allow it once. In System Settings, turn on the switch next to **RTL8127App**, then come back here.": {
+-      "localizations": {
+-        "fr": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "macOS demande votre accord une seule fois. Dans Réglages Système, activez l'interrupteur à côté de **RTL8127App**, puis revenez ici."
 +    "MTU %@" : {
 +      "localizations" : {
 +        "de" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "MTU %@"
-+          }
-+        },
+           }
+         },
+-        "de": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "macOS fragt einmalig um Erlaubnis. Aktiviere in den Systemeinstellungen den Schalter neben **RTL8127App** und komm dann hierher zurück."
 +        "es" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "MTU %@"
-+          }
-+        },
+           }
+         },
+-        "es": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "macOS pide tu permiso una sola vez. En Ajustes del Sistema, activa el interruptor junto a **RTL8127App** y vuelve aquí."
 +        "fr" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "MTU %@"
-+          }
-+        },
+           }
+         },
+-        "it": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "macOS chiede il permesso una sola volta. In Impostazioni di Sistema, attiva l'interruttore accanto a **RTL8127App**, poi torna qui."
 +        "it" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "MTU %@"
-+          }
-+        },
+           }
+         },
+-        "ja": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "macOS が一度だけ許可を求めます。システム設定で **RTL8127App** の横のスイッチをオンにして、ここに戻ってください。"
 +        "ja" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "MTU %@"
-+          }
-+        },
+           }
+         },
+-        "zh-Hans": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "macOS 只会询问一次。请在系统设置中打开 **RTL8127App** 旁边的开关，然后回到这里。"
 +        "zh-Hans" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "MTU %@"
-+          }
-+        }
-+      }
-+    },
+           }
+         }
+       }
+     },
+-    "Open System Settings": {
+-      "localizations": {
+-        "fr": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Ouvrir Réglages Système"
 +    "Named PCI Path" : {
 +      "localizations" : {
 +        "de" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "PCI-Pfad mit Gerätenamen"
-+          }
-+        },
+           }
+         },
+-        "de": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Systemeinstellungen öffnen"
 +        "es" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Ruta PCI con nombres"
-+          }
-+        },
+           }
+         },
+-        "es": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Abrir Ajustes del Sistema"
 +        "fr" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Chemin PCI nommé"
-+          }
-+        },
+           }
+         },
+-        "it": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Apri Impostazioni di Sistema"
 +        "it" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Percorso PCI con i nomi"
-+          }
-+        },
+           }
+         },
+-        "ja": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "システム設定を開く"
 +        "ja" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "名前付きPCIパス"
-+          }
-+        },
+           }
+         },
+-        "zh-Hans": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "打开系统设置"
 +        "zh-Hans" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "带设备名称的 PCI 路径"
-+          }
-+        }
-+      }
-+    },
+           }
+         }
+       }
+     },
+-    "Driver installed": {
+-      "localizations": {
+-        "fr": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Pilote installé"
 +    "Network" : {
 +      "localizations" : {
 +        "de" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Netzwerk"
-+          }
-+        },
+           }
+         },
+-        "de": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Treiber installiert"
 +        "es" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Red"
-+          }
-+        },
+           }
+         },
+-        "es": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Controlador instalado"
 +        "fr" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Réseau"
-+          }
-+        },
+           }
+         },
+-        "it": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Driver installato"
 +        "it" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Rete"
-+          }
-+        },
+           }
+         },
+-        "ja": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "ドライバはインストール済み"
 +        "ja" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "ネットワーク"
-+          }
-+        },
+           }
+         },
+-        "zh-Hans": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "驱动已安装"
 +        "zh-Hans" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "网络"
-+          }
-+        }
-+      }
-+    },
+           }
+         }
+       }
+     },
+-    "Loads automatically whenever a supported card is connected.": {
+-      "localizations": {
+-        "fr": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Se charge automatiquement dès qu'une carte compatible est branchée."
 +    "No compatible interfaces" : {
 +      "localizations" : {
 +        "de" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Keine kompatiblen Schnittstellen"
-+          }
-+        },
+           }
+         },
+-        "de": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Wird automatisch geladen, sobald eine unterstützte Karte angeschlossen ist."
 +        "es" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "No hay interfaces compatibles"
-+          }
-+        },
+           }
+         },
+-        "es": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Se carga automáticamente cuando se conecta una tarjeta compatible."
 +        "fr" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Aucune interface compatible"
-+          }
-+        },
+           }
+         },
+-        "it": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Si carica automaticamente quando viene collegata una scheda supportata."
 +        "it" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Nessuna interfaccia compatibile"
-+          }
-+        },
+           }
+         },
+-        "ja": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "対応カードを接続すると自動的に読み込まれます。"
 +        "ja" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "対応するインターフェイスがありません"
-+          }
-+        },
+           }
+         },
+-        "zh-Hans": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "连接受支持的网卡时会自动加载。"
 +        "zh-Hans" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "没有兼容的接口"
-+          }
-+        }
-+      }
-+    },
+           }
+         }
+       }
+     },
+-    "Restart required": {
+-      "localizations": {
+-        "fr": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Redémarrage nécessaire"
++    "No driver attached" : {
++      "localizations" : {
++        "de" : {
++          "stringUnit" : {
++            "state" : "translated",
++            "value" : "Kein Treiber gebunden"
+           }
+         },
+-        "de": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Neustart erforderlich"
++        "es" : {
++          "stringUnit" : {
++            "state" : "translated",
++            "value" : "No hay ningún controlador asociado"
+           }
+         },
+-        "es": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Es necesario reiniciar"
++        "fr" : {
++          "stringUnit" : {
++            "state" : "translated",
++            "value" : "Aucun pilote associé"
+           }
+         },
+-        "it": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Riavvio necessario"
++        "it" : {
++          "stringUnit" : {
++            "state" : "translated",
++            "value" : "Nessun driver associato"
+           }
+         },
+-        "ja": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "再起動が必要です"
++        "ja" : {
++          "stringUnit" : {
++            "state" : "translated",
++            "value" : "ドライバが接続されていません"
+           }
+         },
+-        "zh-Hans": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "需要重新启动"
++        "zh-Hans" : {
++          "stringUnit" : {
++            "state" : "translated",
++            "value" : "未绑定驱动程序"
+           }
+         }
+       }
+     },
+-    "The driver will be active after you restart your Mac.": {
+-      "localizations": {
+-        "fr": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Le pilote sera actif après le redémarrage du Mac."
 +    "No driver is attached to %@. Open RTL8127App to check the driver status." : {
 +      "localizations" : {
 +        "de" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Für %@ ist kein Treiber gebunden. Öffne RTL8127App, um den Treiberstatus zu prüfen."
-+          }
-+        },
+           }
+         },
+-        "de": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Der Treiber ist nach dem Neustart des Mac aktiv."
 +        "es" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "No hay ningún controlador asociado a %@. Abre RTL8127App para comprobar el estado del controlador."
-+          }
-+        },
+           }
+         },
+-        "es": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "El controlador estará activo tras reiniciar el Mac."
 +        "fr" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Aucun pilote n’est associé à %@. Ouvrez RTL8127App pour vérifier l’état du pilote."
-+          }
-+        },
+           }
+         },
+-        "it": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Il driver sarà attivo dopo il riavvio del Mac."
 +        "it" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Nessun driver è associato a %@. Apri RTL8127App per verificare lo stato del driver."
-+          }
-+        },
+           }
+         },
+-        "ja": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Mac を再起動するとドライバが有効になります。"
 +        "ja" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "%@ にドライバが接続されていません。RTL8127App を開いてドライバの状態を確認してください。"
-+          }
-+        },
+           }
+         },
+-        "zh-Hans": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "重新启动 Mac 后驱动即可生效。"
 +        "zh-Hans" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "%@ 未绑定驱动程序。请打开 RTL8127App 查看驱动程序状态。"
-+          }
-+        }
-+      }
-+    },
+           }
+         }
+       }
+     },
+-    "Installation failed": {
+-      "localizations": {
+-        "fr": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Échec de l'installation"
 +    "No link" : {
 +      "localizations" : {
 +        "de" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Keine Verbindung"
-+          }
-+        },
+           }
+         },
+-        "de": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Installation fehlgeschlagen"
 +        "es" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Sin enlace"
-+          }
-+        },
+           }
+         },
+-        "es": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Error de instalación"
 +        "fr" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Pas de lien"
-+          }
-+        },
+           }
+         },
+-        "it": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Installazione non riuscita"
 +        "it" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Nessun collegamento"
-+          }
-+        },
+           }
+         },
+-        "ja": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "インストールに失敗しました"
 +        "ja" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "リンクなし"
-+          }
-+        },
+           }
+         },
+-        "zh-Hans": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "安装失败"
 +        "zh-Hans" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "无链路"
-+          }
-+        }
-+      }
-+    },
+           }
+         }
+       }
+     },
+-    "Try again": {
+-      "localizations": {
+-        "fr": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Réessayer"
 +    "No link options enabled." : {
 +      "localizations" : {
 +        "de" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Keine Verbindungsoptionen aktiviert."
-+          }
-+        },
+           }
+         },
+-        "de": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Erneut versuchen"
 +        "es" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "No hay opciones de enlace activadas."
-+          }
-+        },
+           }
+         },
+-        "es": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Reintentar"
 +        "fr" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Aucune option de liaison activée."
-+          }
-+        },
+           }
+         },
+-        "it": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Riprova"
 +        "it" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Nessuna opzione del collegamento attiva."
-+          }
-+        },
+           }
+         },
+-        "ja": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "再試行"
 +        "ja" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "有効なリンクオプションはありません。"
-+          }
-+        },
+           }
+         },
+-        "zh-Hans": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "重试"
 +        "zh-Hans" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "没有启用链路选项。"
-+          }
-+        }
-+      }
-+    },
+           }
+         }
+       }
+     },
+-    "%@ detected": {
+-      "localizations": {
+-        "fr": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "%@ détectée"
 +    "Open System Settings" : {
 +      "localizations" : {
 +        "de" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Systemeinstellungen öffnen"
-+          }
-+        },
+           }
+         },
+-        "de": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "%@ erkannt"
 +        "es" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Abrir Ajustes del Sistema"
-+          }
-+        },
+           }
+         },
+-        "es": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "%@ detectada"
 +        "fr" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Ouvrir Réglages Système"
-+          }
-+        },
+           }
+         },
+-        "it": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "%@ rilevata"
 +        "it" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Apri Impostazioni di Sistema"
-+          }
-+        },
+           }
+         },
+-        "ja": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "%@ を検出"
 +        "ja" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "システム設定を開く"
-+          }
-+        },
+           }
+         },
+-        "zh-Hans": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "检测到 %@"
 +        "zh-Hans" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "打开系统设置"
-+          }
-+        }
-+      }
-+    },
+           }
+         }
+       }
+     },
+-    "Connected via %@, driver attached.": {
+-      "localizations": {
+-        "fr": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Branchée en %@, pilote actif."
 +    "PCI Bus Address" : {
 +      "localizations" : {
 +        "de" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "PCI-Busadresse"
-+          }
-+        },
+           }
+         },
+-        "de": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Verbunden über %@, Treiber aktiv."
 +        "es" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Dirección del bus PCI"
-+          }
-+        },
+           }
+         },
+-        "es": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Conectada por %@, controlador activo."
 +        "fr" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Adresse du bus PCI"
-+          }
-+        },
+           }
+         },
+-        "it": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Collegata via %@, driver attivo."
 +        "it" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Indirizzo bus PCI"
-+          }
-+        },
+           }
+         },
+-        "ja": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "%@ で接続、ドライバは動作中。"
 +        "ja" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "PCIバスアドレス"
-+          }
-+        },
+           }
+         },
+-        "zh-Hans": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "通过 %@ 连接，驱动已加载。"
 +        "zh-Hans" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "PCI 总线地址"
-+          }
-+        }
-+      }
-+    },
+           }
+         }
+       }
+     },
+-    "Connected via %@. Driver not attached yet — this can take a few seconds. If it stays like this, unplug and replug the card.": {
+-      "localizations": {
+-        "fr": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Branchée en %@. Le pilote n'est pas encore attaché, cela peut prendre quelques secondes. Si rien ne change, débranchez et rebranchez la carte."
 +    "PCI Path" : {
 +      "localizations" : {
 +        "de" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "PCI-Pfad"
-+          }
-+        },
+           }
+         },
+-        "de": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Verbunden über %@. Der Treiber ist noch nicht verbunden, das kann einige Sekunden dauern. Falls sich nichts ändert, Karte ab- und wieder anstecken."
 +        "es" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Ruta PCI"
-+          }
-+        },
+           }
+         },
+-        "es": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Conectada por %@. El controlador aún no está asociado; puede tardar unos segundos. Si no cambia, desconecta y vuelve a conectar la tarjeta."
 +        "fr" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Chemin PCI"
-+          }
-+        },
+           }
+         },
+-        "it": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Collegata via %@. Il driver non è ancora collegato, può richiedere qualche secondo. Se non cambia nulla, scollega e ricollega la scheda."
 +        "it" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Percorso PCI"
-+          }
-+        },
+           }
+         },
+-        "ja": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "%@ で接続。ドライバはまだ接続されていません。数秒かかることがあります。変わらない場合はカードを抜き差ししてください。"
 +        "ja" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "PCIパス"
-+          }
-+        },
+           }
+         },
+-        "zh-Hans": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "通过 %@ 连接。驱动尚未加载，可能需要几秒钟。如果一直如此，请拔下并重新插入网卡。"
 +        "zh-Hans" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "PCI 路径"
-+          }
-+        }
-+      }
-+    },
+           }
+         }
+       }
+     },
+-    "Connected via %@. Finish the driver installation above.": {
+-      "localizations": {
+-        "fr": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Branchée en %@. Terminez d'abord l'installation du pilote ci-dessus."
++    "Prompt for Driver Updates on Startup" : {
++      "localizations" : {
++        "de" : {
++          "stringUnit" : {
++            "state" : "translated",
++            "value" : "Beim Start auf Treiberupdates hinweisen"
+           }
+         },
+-        "de": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Verbunden über %@. Schließe zuerst die Treiberinstallation oben ab."
++        "es" : {
++          "stringUnit" : {
++            "state" : "translated",
++            "value" : "Avisar de actualizaciones del controlador al iniciar"
+           }
+         },
+-        "es": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Conectada por %@. Termina primero la instalación del controlador."
++        "fr" : {
++          "stringUnit" : {
++            "state" : "translated",
++            "value" : "Proposer les mises à jour du pilote au démarrage"
+           }
+         },
+-        "it": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Collegata via %@. Completa prima l'installazione del driver qui sopra."
++        "it" : {
++          "stringUnit" : {
++            "state" : "translated",
++            "value" : "Proponi gli aggiornamenti del driver all’avvio"
+           }
+         },
+-        "ja": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "%@ で接続。先に上のドライバのインストールを完了してください。"
++        "ja" : {
++          "stringUnit" : {
++            "state" : "translated",
++            "value" : "起動時にドライバの更新を案内"
+           }
+         },
+-        "zh-Hans": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "通过 %@ 连接。请先完成上方的驱动安装。"
++        "zh-Hans" : {
++          "stringUnit" : {
++            "state" : "translated",
++            "value" : "启动时提示更新驱动程序"
+           }
+         }
+       }
+     },
+-    "No card detected": {
+-      "localizations": {
+-        "fr": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Aucune carte détectée"
 +    "Quit RTL8127App" : {
 +      "localizations" : {
 +        "de" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "RTL8127App beenden"
-+          }
-+        },
+           }
+         },
+-        "de": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Keine Karte erkannt"
 +        "es" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Salir de RTL8127App"
-+          }
-+        },
+           }
+         },
+-        "es": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "No se detecta ninguna tarjeta"
 +        "fr" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Quitter RTL8127App"
-+          }
-+        },
+           }
+         },
+-        "it": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Nessuna scheda rilevata"
 +        "it" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Esci da RTL8127App"
-+          }
-+        },
+           }
+         },
+-        "ja": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "カードが見つかりません"
 +        "ja" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "RTL8127Appを終了"
-+          }
-+        },
+           }
+         },
+-        "zh-Hans": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "未检测到网卡"
 +        "zh-Hans" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "退出 RTL8127App"
-+          }
-+        }
-+      }
-+    },
+           }
+         }
+       }
+     },
+-    "Plug in the card (or the Thunderbolt enclosure holding it). It will show up here automatically.": {
+-      "localizations": {
+-        "fr": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Branchez la carte (ou le boîtier Thunderbolt qui la contient). Elle apparaîtra ici automatiquement."
 +    "Remove Driver…" : {
 +      "localizations" : {
 +        "de" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Treiber entfernen …"
-+          }
-+        },
+           }
+         },
+-        "de": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Schließe die Karte an (oder das Thunderbolt-Gehäuse, in dem sie steckt). Sie erscheint hier automatisch."
 +        "es" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Quitar el controlador…"
-+          }
-+        },
+           }
+         },
+-        "es": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Conecta la tarjeta (o la caja Thunderbolt que la contiene). Aparecerá aquí automáticamente."
 +        "fr" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Retirer le pilote…"
-+          }
-+        },
+           }
+         },
+-        "it": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Collega la scheda (o il box Thunderbolt che la contiene). Comparirà qui automaticamente."
 +        "it" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Rimuovi driver…"
-+          }
-+        },
+           }
+         },
+-        "ja": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "カード（またはカードを収めた Thunderbolt エンクロージャ）を接続してください。ここに自動的に表示されます。"
 +        "ja" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "ドライバを削除…"
-+          }
-+        },
+           }
+         },
+-        "zh-Hans": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "请插入网卡（或装有网卡的雷雳扩展盒），它会自动显示在这里。"
 +        "zh-Hans" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "移除驱动…"
-+          }
-+        }
-+      }
-+    },
+           }
+         }
+       }
+     },
+-    "Link up": {
+-      "localizations": {
+-        "fr": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Lien établi"
 +    "Removing…" : {
 +      "localizations" : {
 +        "de" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Wird entfernt…"
-+          }
-+        },
+           }
+         },
+-        "de": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Verbindung aktiv"
 +        "es" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Eliminando…"
-+          }
-+        },
+           }
+         },
+-        "es": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Enlace activo"
 +        "fr" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Suppression…"
-+          }
-+        },
+           }
+         },
+-        "it": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Collegamento attivo"
 +        "it" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Rimozione…"
-+          }
-+        },
+           }
+         },
+-        "ja": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "リンク確立"
 +        "ja" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "削除中…"
-+          }
-+        },
+           }
+         },
+-        "zh-Hans": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "链路已连接"
 +        "zh-Hans" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "正在移除…"
-+          }
-+        }
-+      }
-+    },
+           }
+         }
+       }
+     },
+-    "No link": {
+-      "localizations": {
+-        "fr": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Pas de lien"
 +    "Restart required" : {
 +      "localizations" : {
 +        "de" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Neustart erforderlich"
-+          }
-+        },
+           }
+         },
+-        "de": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Keine Verbindung"
 +        "es" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Es necesario reiniciar"
-+          }
-+        },
+           }
+         },
+-        "es": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Sin enlace"
 +        "fr" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Redémarrage nécessaire"
-+          }
-+        },
+           }
+         },
+-        "it": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Nessun collegamento"
 +        "it" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Riavvio necessario"
-+          }
-+        },
+           }
+         },
+-        "ja": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "リンクなし"
 +        "ja" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "再起動が必要です"
-+          }
-+        },
+           }
+         },
+-        "zh-Hans": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "无链路"
 +        "zh-Hans" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "需要重新启动"
-+          }
-+        }
-+      }
-+    },
+           }
+         }
+       }
+     },
+-    "Configure it like any Ethernet port in System Settings › Network.": {
+-      "localizations": {
+-        "fr": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Configurez-la comme n'importe quel port Ethernet dans Réglages Système › Réseau."
 +    "Restart your Mac to finish applying the driver change." : {
 +      "localizations" : {
 +        "de" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Starte den Mac neu, um die Treiberänderung abzuschließen."
-+          }
-+        },
+           }
+         },
+-        "de": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Konfiguriere sie wie jeden Ethernet-Anschluss unter Systemeinstellungen › Netzwerk."
 +        "es" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Reinicia el Mac para terminar de aplicar el cambio del controlador."
-+          }
-+        },
+           }
+         },
+-        "es": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Configúrala como cualquier puerto Ethernet en Ajustes del Sistema › Red."
 +        "fr" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Redémarrez votre Mac pour terminer la modification du pilote."
-+          }
-+        },
+           }
+         },
+-        "it": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Configurala come qualsiasi porta Ethernet in Impostazioni di Sistema › Rete."
 +        "it" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Riavvia il Mac per completare la modifica del driver."
-+          }
-+        },
+           }
+         },
+-        "ja": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "システム設定 › ネットワークで、通常の Ethernet ポートと同じように設定してください。"
 +        "ja" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "ドライバの変更を完了するには Mac を再起動してください。"
-+          }
-+        },
+           }
+         },
+-        "zh-Hans": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "在系统设置 › 网络中像普通以太网端口一样进行配置。"
 +        "zh-Hans" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "重新启动 Mac 以完成驱动程序更改。"
-+          }
-+        }
-+      }
-+    },
+           }
+         }
+       }
+     },
+-    "Check the cable, the SFP+ module or DAC, and the switch port.": {
+-      "localizations": {
+-        "fr": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Vérifiez le câble, le module SFP+ ou DAC, et le port du switch."
 +    "RTL8127 10GbE Driver" : {
 +      "localizations" : {
 +        "de" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "RTL8127 10GbE-Treiber"
-+          }
-+        },
+           }
+         },
+-        "de": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Prüfe das Kabel, das SFP+-Modul bzw. DAC und den Switch-Port."
 +        "es" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Controlador RTL8127 10GbE"
-+          }
-+        },
+           }
+         },
+-        "es": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Comprueba el cable, el módulo SFP+ o DAC y el puerto del switch."
 +        "fr" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Pilote RTL8127 10GbE"
-+          }
-+        },
+           }
+         },
+-        "it": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Controlla il cavo, il modulo SFP+ o DAC e la porta dello switch."
 +        "it" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Driver RTL8127 10GbE"
-+          }
-+        },
+           }
+         },
+-        "ja": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "ケーブル、SFP+ モジュールまたは DAC、スイッチのポートを確認してください。"
 +        "ja" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "RTL8127 10GbE ドライバ"
-+          }
-+        },
+           }
+         },
+-        "zh-Hans": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "请检查线缆、SFP+ 模块或 DAC，以及交换机端口。"
 +        "zh-Hans" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "RTL8127 10GbE 驱动"
-+          }
-+        }
-+      }
-+    },
+           }
+         }
+       }
+     },
+-    "Network": {
+-      "localizations": {
+-        "fr": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Réseau"
 +    "RTL8127: no driver attached" : {
 +      "localizations" : {
 +        "de" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "RTL8127: Kein Treiber gebunden"
-+          }
-+        },
+           }
+         },
+-        "de": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Netzwerk"
 +        "es" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "RTL8127: ningún controlador asociado"
-+          }
-+        },
+           }
+         },
+-        "es": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Red"
 +        "fr" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "RTL8127 : aucun pilote associé"
-+          }
-+        },
+           }
+         },
+-        "it": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Rete"
 +        "it" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "RTL8127: nessun driver associato"
-+          }
-+        },
+           }
+         },
+-        "ja": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "ネットワーク"
 +        "ja" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "RTL8127：ドライバが接続されていません"
-+          }
-+        },
+           }
+         },
+-        "zh-Hans": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "网络"
 +        "zh-Hans" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "RTL8127：未绑定驱动程序"
-+          }
-+        }
-+      }
-+    },
+           }
+         }
+       }
+     },
+-    "%lld Gbit/s": {
+-      "shouldTranslate": false
 +    "RTL8127: unplug and replug the card" : {
 +      "localizations" : {
 +        "de" : {
@@ -3247,18 +3403,102 @@ index 3c816c9..3748874 100644
 +        }
 +      }
      },
--    "Move this app to Applications": {
--      "localizations": {
--        "fr": {
--          "stringUnit": {
--            "state": "translated",
--            "value": "Déplacez cette app dans Applications"
+-    "%lld Mbit/s": {
+-      "shouldTranslate": false
 +    "Select a compatible interface or reconnect the selected adapter." : {
 +      "localizations" : {
 +        "de" : {
 +          "stringUnit" : {
 +            "state" : "translated",
 +            "value" : "Wähle eine kompatible Schnittstelle aus oder verbinde den ausgewählten Adapter erneut."
++          }
++        },
++        "es" : {
++          "stringUnit" : {
++            "state" : "translated",
++            "value" : "Selecciona una interfaz compatible o vuelve a conectar el adaptador seleccionado."
++          }
++        },
++        "fr" : {
++          "stringUnit" : {
++            "state" : "translated",
++            "value" : "Sélectionnez une interface compatible ou reconnectez l’adaptateur sélectionné."
++          }
++        },
++        "it" : {
++          "stringUnit" : {
++            "state" : "translated",
++            "value" : "Seleziona un’interfaccia compatibile o ricollega l’adattatore selezionato."
++          }
++        },
++        "ja" : {
++          "stringUnit" : {
++            "state" : "translated",
++            "value" : "対応するインターフェイスを選択するか、選択したアダプターを接続し直してください。"
++          }
++        },
++        "zh-Hans" : {
++          "stringUnit" : {
++            "state" : "translated",
++            "value" : "请选择兼容的接口，或重新连接选中的适配器。"
++          }
++        }
++      }
+     },
+-    "· %@": {
+-      "shouldTranslate": false
++    "Select All" : {
++      "localizations" : {
++        "de" : {
++          "stringUnit" : {
++            "state" : "translated",
++            "value" : "Alles auswählen"
++          }
++        },
++        "es" : {
++          "stringUnit" : {
++            "state" : "translated",
++            "value" : "Seleccionar todo"
++          }
++        },
++        "fr" : {
++          "stringUnit" : {
++            "state" : "translated",
++            "value" : "Tout sélectionner"
++          }
++        },
++        "it" : {
++          "stringUnit" : {
++            "state" : "translated",
++            "value" : "Seleziona tutto"
++          }
++        },
++        "ja" : {
++          "stringUnit" : {
++            "state" : "translated",
++            "value" : "すべてを選択"
++          }
++        },
++        "zh-Hans" : {
++          "stringUnit" : {
++            "state" : "translated",
++            "value" : "全选"
++          }
++        }
++      }
+     },
+-    "Move this app to Applications": {
+-      "localizations": {
+-        "fr": {
+-          "stringUnit": {
+-            "state": "translated",
+-            "value": "Déplacez cette app dans Applications"
++    "Settings" : {
++      "localizations" : {
++        "de" : {
++          "stringUnit" : {
++            "state" : "translated",
++            "value" : "Einstellungen"
            }
          },
 -        "de": {
@@ -3268,7 +3508,7 @@ index 3c816c9..3748874 100644
 +        "es" : {
 +          "stringUnit" : {
 +            "state" : "translated",
-+            "value" : "Selecciona una interfaz compatible o vuelve a conectar el adaptador seleccionado."
++            "value" : "Ajustes"
            }
          },
 -        "es": {
@@ -3278,7 +3518,7 @@ index 3c816c9..3748874 100644
 +        "fr" : {
 +          "stringUnit" : {
 +            "state" : "translated",
-+            "value" : "Sélectionnez une interface compatible ou reconnectez l’adaptateur sélectionné."
++            "value" : "Réglages"
            }
          },
 -        "it": {
@@ -3288,7 +3528,7 @@ index 3c816c9..3748874 100644
 +        "it" : {
 +          "stringUnit" : {
 +            "state" : "translated",
-+            "value" : "Seleziona un’interfaccia compatibile o ricollega l’adattatore selezionato."
++            "value" : "Impostazioni"
            }
          },
 -        "ja": {
@@ -3298,7 +3538,7 @@ index 3c816c9..3748874 100644
 +        "ja" : {
 +          "stringUnit" : {
 +            "state" : "translated",
-+            "value" : "対応するインターフェイスを選択するか、選択したアダプターを接続し直してください。"
++            "value" : "設定"
            }
          },
 -        "zh-Hans": {
@@ -3308,7 +3548,7 @@ index 3c816c9..3748874 100644
 +        "zh-Hans" : {
 +          "stringUnit" : {
 +            "state" : "translated",
-+            "value" : "请选择兼容的接口，或重新连接选中的适配器。"
++            "value" : "设置"
            }
          }
        }
@@ -3319,12 +3559,12 @@ index 3c816c9..3748874 100644
 -          "stringUnit": {
 -            "state": "translated",
 -            "value": "macOS n'installe les pilotes que depuis une app située dans le dossier Applications."
-+    "Select All" : {
++    "Settings…" : {
 +      "localizations" : {
 +        "de" : {
 +          "stringUnit" : {
 +            "state" : "translated",
-+            "value" : "Alles auswählen"
++            "value" : "Einstellungen …"
            }
          },
 -        "de": {
@@ -3334,7 +3574,7 @@ index 3c816c9..3748874 100644
 +        "es" : {
 +          "stringUnit" : {
 +            "state" : "translated",
-+            "value" : "Seleccionar todo"
++            "value" : "Ajustes…"
            }
          },
 -        "es": {
@@ -3344,7 +3584,7 @@ index 3c816c9..3748874 100644
 +        "fr" : {
 +          "stringUnit" : {
 +            "state" : "translated",
-+            "value" : "Tout sélectionner"
++            "value" : "Réglages…"
            }
          },
 -        "it": {
@@ -3354,7 +3594,7 @@ index 3c816c9..3748874 100644
 +        "it" : {
 +          "stringUnit" : {
 +            "state" : "translated",
-+            "value" : "Seleziona tutto"
++            "value" : "Impostazioni…"
            }
          },
 -        "ja": {
@@ -3364,7 +3604,7 @@ index 3c816c9..3748874 100644
 +        "ja" : {
 +          "stringUnit" : {
 +            "state" : "translated",
-+            "value" : "すべてを選択"
++            "value" : "設定…"
            }
          },
 -        "zh-Hans": {
@@ -3374,7 +3614,7 @@ index 3c816c9..3748874 100644
 +        "zh-Hans" : {
 +          "stringUnit" : {
 +            "state" : "translated",
-+            "value" : "全选"
++            "value" : "设置…"
            }
          }
        }
@@ -4837,7 +5077,7 @@ index 3c816c9..3748874 100644
  }
 \ No newline at end of file
 diff --git a/RTL8127Dext/RTL8127App/RTL8127App.swift b/RTL8127Dext/RTL8127App/RTL8127App.swift
-index 5347c78..be45141 100644
+index 5347c78..c18b0c4 100644
 --- a/RTL8127Dext/RTL8127App/RTL8127App.swift
 +++ b/RTL8127Dext/RTL8127App/RTL8127App.swift
 @@ -4,13 +4,14 @@
@@ -4869,7 +5109,7 @@ index 5347c78..be45141 100644
  }
  
  /// What the user decided on a macOS that has Apple's Realtek driver.
-@@ -48,44 +45,292 @@ enum DriverMode: String {
+@@ -48,44 +45,406 @@ enum DriverMode: String {
      }
  }
  
@@ -4886,7 +5126,7 @@ index 5347c78..be45141 100644
 +    }
 +}
 +
-+struct DriverUpdate {
++struct DriverUpdate: Equatable {
 +    let enabled: DriverVersion
 +    let bundled: DriverVersion
 +
@@ -4904,13 +5144,15 @@ index 5347c78..be45141 100644
 +
 +@main
 +@MainActor
-+final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate {
++final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate, NSMenuDelegate {
 +    private let manager = DriverManager()
 +    private var mainWindow: NSWindow?
 +    private var mainWindowOpen = false
++    private var settingsWindow: NSWindow?
 +    private var statusItem: NSStatusItem?
 +    private var loginChecksPending = false
 +    private var updatePanel: NSPanel?
++    private var displayedDriverUpdate: DriverUpdate?
 +    private var offeredUpdate = false
 +
 +    static func main() {
@@ -4942,20 +5184,30 @@ index 5347c78..be45141 100644
 +        }
 +    }
 +
++    func applicationDidBecomeActive(_ notification: Notification) {
++        if mainWindowOpen || settingsWindow != nil { manager.refreshLaunchAtLogin() }
++        if mainWindowOpen { manager.refreshDriverApproval() }
++    }
++
 +    func applicationShouldHandleReopen(_ sender: NSApplication, hasVisibleWindows: Bool) -> Bool {
 +        showMainWindow()
 +        return false
 +    }
 +
 +    func applicationShouldTerminateAfterLastWindowClosed(_ sender: NSApplication) -> Bool {
-+        !manager.menuBarMode && !loginChecksPending && updatePanel == nil
++        !manager.menuBarMode && !loginChecksPending && settingsWindow == nil && updatePanel == nil
 +    }
 +
 +    func windowWillClose(_ notification: Notification) {
-+        if let panel = notification.object as? NSPanel, panel === updatePanel {
++        guard let window = notification.object as? NSWindow else { return }
++        if window === updatePanel {
 +            updatePanel = nil
++            displayedDriverUpdate = nil
 +            quitIfIdle()
-+        } else {
++        } else if window === settingsWindow {
++            settingsWindow = nil
++            quitIfIdle()
++        } else if window === mainWindow {
 +            mainWindowOpen = false
 +            manager.stopMonitoring()
 +            updatePresentation()
@@ -4978,23 +5230,24 @@ index 5347c78..be45141 100644
 +    }
 +
 +    private func quitIfIdle() {
-+        if !loginChecksPending && !manager.menuBarMode && !mainWindowOpen && updatePanel == nil {
++        if !loginChecksPending && !manager.menuBarMode && !mainWindowOpen && settingsWindow == nil && updatePanel == nil {
 +            NSApp.terminate(nil)
 +        }
 +    }
 +
 +    private func offerDriverUpdate(_ update: DriverUpdate) {
-+        guard !offeredUpdate else { return }
++        guard manager.showDriverUpdatePanelAtStartup && !offeredUpdate else { return }
 +        offeredUpdate = true
 +        showDriverUpdate(update)
 +    }
 +
 +    private func showDriverUpdate(_ update: DriverUpdate) {
-+        if let updatePanel {
++        if let updatePanel, displayedDriverUpdate == update {
 +            updatePanel.makeKeyAndOrderFront(nil)
 +            NSApp.activate()
 +            return
 +        }
++        updatePanel?.close()
 +        let panel = NSPanel(contentRect: .zero, styleMask: [.titled, .closable], backing: .buffered, defer: false)
 +        panel.title = "RTL8127App"
 +        panel.isReleasedWhenClosed = false
@@ -5005,7 +5258,7 @@ index 5347c78..be45141 100644
 +        }, install: { [weak self, weak panel] in
 +            guard let self else { return }
 +            self.presentMainWindow()
-+            self.manager.installDriverUpdate()
++            self.manager.installDriverUpdate(update)
 +            panel?.close()
 +        })
 +        let controller = NSHostingController(rootView: view)
@@ -5014,6 +5267,7 @@ index 5347c78..be45141 100644
 +        panel.center()
 +        panel.delegate = self
 +        updatePanel = panel
++        displayedDriverUpdate = update
 +        NSApp.activate()
 +        panel.makeKeyAndOrderFront(nil)
 +    }
@@ -5025,11 +5279,7 @@ index 5347c78..be45141 100644
 +
 +    private func presentMainWindow() {
 +        if mainWindow == nil {
-+            let view = ContentView(manager: manager, setMenuBarMode: { [weak self] enabled in
-+                guard let self else { return }
-+                self.manager.menuBarMode = enabled
-+                self.updatePresentation()
-+            }, reviewDriverUpdate: { [weak self] update in
++            let view = ContentView(manager: manager, reviewDriverUpdate: { [weak self] update in
 +                self?.showDriverUpdate(update)
 +            })
 +            let window = NSWindow(contentViewController: NSHostingController(rootView: view))
@@ -5042,13 +5292,35 @@ index 5347c78..be45141 100644
 +            window.setFrameAutosaveName("RTL8127MainWindow")
 +            window.delegate = self
 +            mainWindow = window
-         }
++        }
 +
 +        mainWindowOpen = true
 +        updatePresentation()
 +        manager.startMonitoring()
 +        mainWindow?.makeKeyAndOrderFront(nil)
 +        NSApp.activate()
++    }
++
++    @objc private func showSettings() {
++        if settingsWindow == nil {
++            let view = AppSettingsView(manager: manager, setMenuBarMode: { [weak self] enabled in
++                guard let self else { return }
++                self.manager.menuBarMode = enabled
++                self.updatePresentation()
++            })
++            let controller = NSHostingController(rootView: view)
++            let window = NSWindow(contentViewController: controller)
++            window.title = String(localized: "Settings")
++            window.styleMask = [.titled, .closable]
++            window.isReleasedWhenClosed = false
++            window.setContentSize(controller.view.fittingSize)
++            window.center()
++            window.delegate = self
++            settingsWindow = window
++        }
++        manager.refreshLaunchAtLogin()
++        NSApp.activate()
++        settingsWindow?.makeKeyAndOrderFront(nil)
 +    }
 +
 +    private func updatePresentation() {
@@ -5060,7 +5332,9 @@ index 5347c78..be45141 100644
 +            icon?.isTemplate = true
 +            item.button?.image = icon
 +            item.button?.setAccessibilityLabel("RTL8127App")
-+            item.menu = makeAppMenu()
++            let menu = makeAppMenu()
++            menu.delegate = self
++            item.menu = menu
 +            statusItem = item
 +        } else if let statusItem {
 +            NSStatusBar.system.removeStatusItem(statusItem)
@@ -5068,19 +5342,84 @@ index 5347c78..be45141 100644
 +        }
 +    }
 +
++    func menuNeedsUpdate(_ menu: NSMenu) {
++        // Refresh the snapshot even when the main window is closed.
++        let cards = Hardware.scan()
++        menu.removeAllItems()
++        for card in cards {
++            addInterface(card, to: menu)
++            menu.addItem(.separator())
++        }
++        addAppMenuItems(to: menu)
++    }
++
++    private func addInterface(_ card: CardInfo, to menu: NSMenu) {
++        let name = card.displayName
++        let heading = menu.addItem(withTitle: name == card.model ? name : "\(name) - \(card.model)",
++                                   action: #selector(showInterface(_:)), keyEquivalent: "")
++        heading.target = self
++        heading.representedObject = card.id
++
++        let font = NSFont.menuFont(ofSize: 0)
++        let title = NSMutableAttributedString(string: heading.title, attributes: [.font: font])
++        title.addAttribute(.font, value: NSFontManager.shared.convert(font, toHaveTrait: .boldFontMask),
++                           range: NSRange(location: 0, length: name.utf16.count))
++        heading.attributedTitle = title
++
++        let driver = card.driver ?? String(localized: "No driver attached")
++        addInterfaceDetail(driver, color: .labelColor, to: menu)
++
++        let link: String
++        switch card.linkUp {
++        case true?:  link = String(localized: "Link up")
++        case false?: link = String(localized: "No link")
++        case nil:    link = String(localized: "Link status unavailable")
+         }
++        let speed = card.linkUp == true ? card.speedMbps.map(linkSpeedText) : nil
++        addInterfaceDetail(speed.map { "\(link) - \($0)" } ?? link, color: .secondaryLabelColor, to: menu)
++    }
++
++    private func addInterfaceDetail(_ text: String, color: NSColor, to menu: NSMenu) {
++        let label = NSTextField(labelWithString: text)
++        label.font = NSFont.menuFont(ofSize: NSFont.smallSystemFontSize)
++        label.textColor = color
++        label.sizeToFit()
++        label.setFrameOrigin(NSPoint(x: 26, y: 1))
++
++        let view = NSView(frame: NSRect(x: 0, y: 0, width: label.frame.maxX + 12, height: label.frame.height + 2))
++        view.addSubview(label)
++
++        let item = NSMenuItem(title: text, action: nil, keyEquivalent: "")
++        item.view = view
++        menu.addItem(item)
+     }
+ 
+-    func applicationShouldTerminateAfterLastWindowClosed(_ sender: NSApplication) -> Bool { true }
++    @objc private func showInterface(_ item: NSMenuItem) {
++        guard let id = item.representedObject as? String else { return }
++        manager.selectedCardID = id
++        showMainWindow()
++    }
++
 +    private func makeAppMenu() -> NSMenu {
 +        let menu = NSMenu(title: "RTL8127App")
++        addAppMenuItems(to: menu)
++        return menu
++    }
++
++    private func addAppMenuItems(to menu: NSMenu) {
 +        let show = menu.addItem(withTitle: String(localized: "Show RTL8127App"),
 +                                action: #selector(showMainWindow), keyEquivalent: "0")
 +        show.target = self
++        let settings = menu.addItem(withTitle: String(localized: "Settings…"),
++                                    action: #selector(showSettings), keyEquivalent: ",")
++        settings.target = self
 +        menu.addItem(.separator())
 +        let quit = menu.addItem(withTitle: String(localized: "Quit RTL8127App"),
 +                                action: #selector(NSApplication.terminate(_:)), keyEquivalent: "q")
 +        quit.target = NSApp
-+        return menu
-     }
- 
--    func applicationShouldTerminateAfterLastWindowClosed(_ sender: NSApplication) -> Bool { true }
++    }
++
 +    private func configureMainMenu() {
 +        let mainMenu = NSMenu()
 +        let appMenu = makeAppMenu()
@@ -5153,6 +5492,15 @@ index 5347c78..be45141 100644
 +    var loginID: String {
 +        networkService.map { "service:\($0.id)" } ?? id
 +    }
++
++    mutating func updateLink(status: Int, speedBitsPerSecond: Int?) {
++        // A later registry node can report a new state without a speed.
++        guard status & 0x1 != 0 else { return }
++        let up = status & 0x2 != 0
++        linkUp = up
++        let mbps = (speedBitsPerSecond ?? 0) / 1_000_000
++        speedMbps = up && mbps > 0 ? mbps : nil
++    }
  
      /// Attached to this project's DriverKit extension.
      var usesOurDriver: Bool { driver == "RTL8127Driver" }
@@ -5161,6 +5509,12 @@ index 5347c78..be45141 100644
 +
 +    // AppleEthernetRL advertises IOPCIMatch 0x812410ec&0xfffcffff.
 +    var matchesAppleDriver: Bool { vendorID == 0x10ec && (0x8124...0x8127).contains(deviceID) }
++}
++
++private func linkSpeedText(_ mbps: Int) -> String {
++    guard mbps >= 1000 else { return String(localized: "\(mbps) Mbit/s") }
++    let gbps = (Double(mbps) / 1000).formatted(.number.precision(.fractionLength(0...3)))
++    return String(localized: "\(gbps) Gbit/s")
  }
  
  enum Hardware {
@@ -5174,7 +5528,7 @@ index 5347c78..be45141 100644
          0x8126: "RTL8126 (5GbE)",
          0x5000: "RTL8126 (5GbE)",
          0x8125: "RTL8125 (2.5GbE)",
-@@ -110,22 +355,118 @@ enum Hardware {
+@@ -110,22 +469,121 @@ enum Hardware {
                                             &iterator) == KERN_SUCCESS else { return [] }
          defer { IOObjectRelease(iterator) }
  
@@ -5206,7 +5560,10 @@ index 5347c78..be45141 100644
              walk(dev, into: &info)
 -            if let ifname = info.interface { info.ipv4 = ipv4Address(of: ifname) }
 +            if let ifname = info.interface {
-+                (info.mtu, info.linkOptions) = linkSettings(of: ifname)
++                let settings = linkSettings(of: ifname, needsSpeed: info.linkUp == true && info.speedMbps == nil)
++                info.mtu = settings.mtu
++                info.linkOptions = settings.options
++                if let speed = settings.speedMbps { info.speedMbps = speed }
 +                (info.macAddress, info.ipv4) = addresses(of: ifname)
 +                if info.macAddress == nil {
 +                    if hardwareAddresses == nil { hardwareAddresses = hardwareMACAddresses() }
@@ -5297,7 +5654,7 @@ index 5347c78..be45141 100644
      }
  
      /// Walk the device's children looking for the driver, the network
-@@ -145,16 +486,15 @@ enum Hardware {
+@@ -145,47 +603,204 @@ enum Hardware {
                  var name = [CChar](repeating: 0, count: 128)
                  IOObjectGetClass(child, &name)
                  let className = String(cString: name)
@@ -5313,15 +5670,16 @@ index 5347c78..be45141 100644
 +                    info.driver = (property(child, "IOUserClass") as? String) ?? className
                  }
              }
--            if let status = property(child, "IOLinkStatus") as? Int {
+             if let status = property(child, "IOLinkStatus") as? Int {
 -                info.linkUp = (status & 0x2) != 0           // kIONetworkLinkActive
-+            if let status = property(child, "IOLinkStatus") as? Int, status & 0x1 != 0 {
-+                // An invalid sample from a child should not erase a valid one.
-+                info.linkUp = status & 0x2 != 0
-                 if let bps = property(child, "IOLinkSpeed") as? Int, bps > 0 {
-                     info.speedMbps = bps / 1_000_000
-                 }
-@@ -164,28 +504,146 @@ enum Hardware {
+-                if let bps = property(child, "IOLinkSpeed") as? Int, bps > 0 {
+-                    info.speedMbps = bps / 1_000_000
+-                }
++                let speed = property(child, "IOLinkSpeed") as? Int
++                info.updateLink(status: status, speedBitsPerSecond: speed)
+             }
+             if let bsd = property(child, "BSD Name") as? String { info.interface = bsd }
+             walk(child, into: &info)
          }
      }
  
@@ -5350,21 +5708,27 @@ index 5347c78..be45141 100644
 +        (0x08000, "LRO_NUM_SEG")
 +    ]
 +
-+    private static func linkSettings(of ifname: String) -> (mtu: Int?, options: [String]?) {
-+        guard ifname.utf8.count < Int(IFNAMSIZ) else { return (nil, nil) }
++    // Swift cannot import the _IOWR expressions for interface requests.
++    private static func interfaceIOCTL(_ number: UInt, size: Int) -> UInt {
++        UInt(IOC_INOUT) | (UInt(size) << 16) | (UInt(UInt8(ascii: "i")) << 8) | number
++    }
++
++    private static func linkSettings(of ifname: String, needsSpeed: Bool)
++        -> (mtu: Int?, options: [String]?, speedMbps: Int?) {
++        guard ifname.utf8.count < Int(IFNAMSIZ) else { return (nil, nil, nil) }
 +        let fd = socket(AF_INET, SOCK_DGRAM, 0)
-+        guard fd >= 0 else { return (nil, nil) }
++        guard fd >= 0 else { return (nil, nil, nil) }
 +        defer { close(fd) }
 +
 +        var request = ifreq()
 +        _ = withUnsafeMutableBytes(of: &request.ifr_name) {
 +            strlcpy($0.baseAddress!.assumingMemoryBound(to: CChar.self), ifname, $0.count)
 +        }
-+        // Swift cannot import the _IOWR macros for SIOCGIFMTU and SIOCGIFCAP.
-+        let interfaceIOCTL = UInt(IOC_INOUT) | (UInt(MemoryLayout<ifreq>.size) << 16)
-+            | (UInt(UInt8(ascii: "i")) << 8)
-+        let mtu = ioctl(fd, interfaceIOCTL | 51, &request) == 0 ? Int(request.ifr_ifru.ifru_mtu) : nil
-+        guard ioctl(fd, interfaceIOCTL | 91, &request) == 0 else { return (mtu, nil) }
++        let speed = needsSpeed ? activeMediaSpeed(of: ifname, fd: fd) : nil
++        let mtuRequest = interfaceIOCTL(51, size: MemoryLayout<ifreq>.size)  // SIOCGIFMTU
++        let capRequest = interfaceIOCTL(91, size: MemoryLayout<ifreq>.size)  // SIOCGIFCAP
++        let mtu = ioctl(fd, mtuRequest, &request) == 0 ? Int(request.ifr_ifru.ifru_mtu) : nil
++        guard ioctl(fd, capRequest, &request) == 0 else { return (mtu, nil, speed) }
 +
 +        // ifru_cap[1] contains enabled flags; ifru_cap[0] contains supported flags.
 +        let enabled = request.ifr_ifru.ifru_cap.1
@@ -5372,7 +5736,44 @@ index 5347c78..be45141 100644
 +        let knownMask = linkOptionNames.reduce(Int32(0)) { $0 | $1.mask }
 +        let unknown = UInt32(bitPattern: enabled & ~knownMask)
 +        if unknown != 0 { options.append(String(format: "0x%X", unknown)) }
-+        return (mtu, options)
++        return (mtu, options, speed)
++    }
++
++    private static func activeMediaSpeed(of ifname: String, fd: Int32) -> Int? {
++        // IOSkywalkLegacyEthernet can publish a valid link with IOLinkSpeed == 0.
++        var media = ifmediareq()
++        _ = withUnsafeMutableBytes(of: &media.ifm_name) {
++            strlcpy($0.baseAddress!.assumingMemoryBound(to: CChar.self), ifname, $0.count)
++        }
++        let request = interfaceIOCTL(72, size: MemoryLayout<ifmediareq>.size)  // SIOCGIFXMEDIA
++        guard ioctl(fd, request, &media) == 0 else { return nil }
++        return ethernetSpeed(status: media.ifm_status, active: media.ifm_active)
++    }
++
++    private static func ethernetSpeed(status: Int32, active: Int32) -> Int? {
++        let linkFlags = IFM_AVALID | IFM_ACTIVE
++        guard status & linkFlags == linkFlags, active & IFM_NMASK == IFM_ETHER else { return nil }
++
++        // Swift cannot import IFM_X subtype constants. Decode the extended values
++        // to the subtype numbers used in net/if_media.h.
++        let subtype = (active & IFM_TMASK_COMPAT) | ((active & IFM_TMASK_EXT) >> IFM_TMASK_EXT_SHIFT)
++        switch subtype {
++        case IFM_10_T, IFM_10_STP, IFM_10_FL:
++            return 10
++        case IFM_100_TX, IFM_100_FX, IFM_100_T4, IFM_100_T2, 52:  // IFM_100_T
++            return 100
++        case IFM_1000_T, IFM_1000_SX, IFM_1000_LX, IFM_1000_CX, IFM_1000_KX, IFM_1000_CX_SGMII, 41:  // IFM_1000_SGMII
++            return 1000
++        case IFM_2500_T, 32, 36, 63:  // SX, KX, X
++            return 2500
++        case IFM_5000_T, 64, 69, 70:  // KR, KR-S, KR1
++            return 5000
++        case IFM_10G_T, IFM_10G_SR, IFM_10G_LR, IFM_10G_CX4, IFM_10G_KX4, IFM_10G_KR, IFM_10G_CR1, IFM_10G_ER,
++             33, 34, 35, 42, 59:  // Twinax, Twinax Long, LRM, SFI, AOC
++            return 10000
++        default:
++            return nil
++        }
 +    }
 +
 +    private static func addresses(of ifname: String) -> (mac: String?, ipv4: String?) {
@@ -5481,30 +5882,36 @@ index 5347c78..be45141 100644
  final class DriverManager: NSObject, ObservableObject, OSSystemExtensionRequestDelegate {
      static let dextIdentifier = "net.wizzz.RTL8127Dext"
      static let settingsURL = URL(string:
-@@ -194,32 +652,57 @@ final class DriverManager: NSObject, ObservableObject, OSSystemExtensionRequestD
+@@ -194,38 +809,72 @@ final class DriverManager: NSObject, ObservableObject, OSSystemExtensionRequestD
  
      @Published var state: DriverState = .checking
      @Published var cards: [CardInfo] = []
 +    @Published private(set) var availableDriverUpdate: DriverUpdate?
++    @Published private(set) var isMovingToApplications = false
++    @Published private(set) var moveToApplicationsError: String?
 +    var onDriverUpdate: ((DriverUpdate) -> Void)?
 +    private let propertiesQuery = DriverPropertiesQuery()
- 
--    @Published var loginCheckEnabled: Bool = (SMAppService.mainApp.status == .enabled)
++
 +    @Published private(set) var launchAtLogin = (SMAppService.mainApp.status == .enabled)
 +    @Published var menuBarMode = UserDefaults.standard.bool(forKey: "menuBarMode") {
 +        didSet { UserDefaults.standard.set(menuBarMode, forKey: "menuBarMode") }
 +    }
++    @Published var showDriverUpdatePanelAtStartup =
++        UserDefaults.standard.object(forKey: "showDriverUpdatePanelAtStartup") as? Bool ?? true {
++        didSet { UserDefaults.standard.set(showDriverUpdatePanelAtStartup, forKey: "showDriverUpdatePanelAtStartup") }
++    }
 +    @Published var selectedCardID = UserDefaults.standard.string(forKey: "selectedCardID") {
 +        didSet { UserDefaults.standard.set(selectedCardID, forKey: "selectedCardID") }
 +    }
-+
+ 
+-    @Published var loginCheckEnabled: Bool = (SMAppService.mainApp.status == .enabled)
 +    // A service ID survives renames. Keep the PCI path for matching an
 +    // excluded card before its interface and network service have appeared.
 +    private static let loginExclusionsKey = "loginExclusions"
 +    @Published private var loginExclusions =
 +        UserDefaults.standard.dictionary(forKey: DriverManager.loginExclusionsKey) as? [String: String] ?? [:]
 +
-+    var selectedCard: CardInfo? { cards.first { $0.id == selectedCardID } }
++    var selectedCard: CardInfo? { cards.first { $0.id == selectedCardID } ?? cards.first }
  
      private var timer: Timer?
 -    private var openedSettings = false
@@ -5520,19 +5927,25 @@ index 5347c78..be45141 100644
 -    /// attached driver, and Apple's kext matches first at boot).
 -    var replugNeeded: Bool {
 -        hasAppleDriver && mode == .ours && cards.contains { $0.usesAppleDriver }
-+    private struct PendingOperation {
-+        let request: OSSystemExtensionRequest
-+        let kind: DriverOperation
-+        let previousState: DriverState
++    private enum DriverRemoval: String {
++        case driver, app
      }
  
 -    /// macOS 27 ships AppleEthernetRL, an in-kernel driver for the Realtek
 -    /// RTL8125/8126/8127 (PCI 10ec:8124-8127). When it is there, this
 -    /// driver is only needed for jumbo frames, so the app leaves the card to
 -    /// macOS unless the user asks otherwise.
++    private struct PendingOperation {
++        let request: OSSystemExtensionRequest
++        let kind: DriverOperation
++        let previousState: DriverState
++        let previousRemoval: DriverRemoval?
++    }
++
 +    private var pendingOperation: PendingOperation?
 +    private var interactiveSessionStarted = false
 +    private static let modeKey = "driverMode"
++    private static let driverRemovalKey = "driverRemoval"
 +
 +    /// macOS 27 ships AppleEthernetRL, an in-kernel driver for some Realtek cards.
      static let appleDriverPath = "/System/Library/Extensions/IONetworkingFamily.kext/Contents/PlugIns/AppleEthernetRL.kext"
@@ -5541,6 +5954,12 @@ index 5347c78..be45141 100644
          FileManager.default.fileExists(atPath: Self.appleDriverPath)
      }
  
+-    var mode: DriverMode? {
+-        get { UserDefaults.standard.string(forKey: Self.modeKey).flatMap(DriverMode.init(rawValue:)) }
+-        set {
+-            if let v = newValue { UserDefaults.standard.set(v.rawValue, forKey: Self.modeKey) }
+-            else { UserDefaults.standard.removeObject(forKey: Self.modeKey) }
+-        }
 +    // The extension is installed or removed for all cards at once.
 +    var canUseSystemDriver: Bool {
 +        hasAppleDriver && !cards.isEmpty && cards.allSatisfy(\.matchesAppleDriver)
@@ -5550,16 +5969,53 @@ index 5347c78..be45141 100644
 +        state == .enabled && mode == nil && canUseSystemDriver
 +    }
 +
-     var mode: DriverMode? {
-         get { UserDefaults.standard.string(forKey: Self.modeKey).flatMap(DriverMode.init(rawValue:)) }
-         set {
-@@ -254,133 +737,250 @@ final class DriverManager: NSObject, ObservableObject, OSSystemExtensionRequestD
++    @Published private(set) var mode =
++        UserDefaults.standard.string(forKey: DriverManager.modeKey).flatMap(DriverMode.init(rawValue:)) {
++        didSet { UserDefaults.standard.set(mode?.rawValue, forKey: Self.modeKey) }
+     }
+ 
+     /// macOS only activates a system extension from an app located in
+@@ -236,151 +885,308 @@ final class DriverManager: NSObject, ObservableObject, OSSystemExtensionRequestD
+ 
+     /// Copy the app into /Applications, relaunch it from there and quit.
+     func moveToApplications() {
++        guard !isInApplications, !isMovingToApplications else { return }
++        moveToApplicationsError = nil
+         let src = Bundle.main.bundleURL
+         let dst = URL(fileURLWithPath: "/Applications").appendingPathComponent(src.lastPathComponent)
+         do {
+-            if FileManager.default.fileExists(atPath: dst.path) {
+-                try FileManager.default.removeItem(at: dst)
+-            }
++            // copyItem fails if an application is already installed at the destination.
+             try FileManager.default.copyItem(at: src, to: dst)
+         } catch {
+-            state = .failed(error.localizedDescription)
++            moveToApplicationsError = error.localizedDescription
+             return
+         }
++
++        isMovingToApplications = true
+         let config = NSWorkspace.OpenConfiguration()
+         config.createsNewApplicationInstance = true
+-        NSWorkspace.shared.openApplication(at: dst, configuration: config) { _, _ in
+-            DispatchQueue.main.async { NSApp.terminate(nil) }
++        NSWorkspace.shared.openApplication(at: dst, configuration: config) { [weak self] _, error in
++            DispatchQueue.main.async {
++                self?.isMovingToApplications = false
++                if let error { self?.moveToApplicationsError = error.localizedDescription }
++                else { NSApp.terminate(nil) }
++            }
          }
      }
  
 -    func start() {
-+    func startMonitoring() {
++    func refreshLaunchAtLogin() {
 +        launchAtLogin = (SMAppService.mainApp.status == .enabled)
++    }
++
++    func startMonitoring() {
++        refreshLaunchAtLogin()
          refreshHardware()
 -        guard isInApplications else { state = .wrongLocation; return }
 +        guard timer == nil else { return }
@@ -5582,13 +6038,17 @@ index 5347c78..be45141 100644
 +    func startInteractiveSession() {
 +        guard !interactiveSessionStarted else { return }
 +        interactiveSessionStarted = true
-+        guard isInApplications else { state = .wrongLocation; return }
-+
-+        inspectInstalledDriver()
++        inspectInstalledDriver(allowStartupActions: true)
 +    }
 +
-+    private func inspectInstalledDriver() {
-+        guard pendingOperation == nil else { return }
++    func refreshDriverApproval() {
++        guard state == .waitingForApproval, pendingOperation == nil else { return }
++        inspectInstalledDriver(allowStartupActions: false)
++    }
++
++    private func inspectInstalledDriver(allowStartupActions: Bool, requestedUpdate: DriverUpdate? = nil) {
++        guard pendingOperation == nil, state != .rebootRequired else { return }
++        guard isInApplications else { state = .wrongLocation; return }
 +        state = .checking
 +        propertiesQuery.query(identifier: Self.dextIdentifier) { [weak self] result in
 +            guard let self, self.state == .checking else { return }
@@ -5598,19 +6058,26 @@ index 5347c78..be45141 100644
 +                let update = self.findDriverUpdate(in: enabled)
 +                if !enabled.isEmpty {
 +                    self.state = .enabled
-+                    if let update {
-+                        self.onDriverUpdate?(update)
-+                    } else if self.mode == .system && self.canUseSystemDriver {
-+                        self.submit(.switchToSystem)
++                    if let requestedUpdate, update == requestedUpdate {
++                        self.activate()
++                    } else if allowStartupActions {
++                        if let update {
++                            self.onDriverUpdate?(update)
++                        } else if self.mode == .system && self.canUseSystemDriver {
++                            self.submit(.switchToSystem)
++                        }
 +                    }
 +                } else if properties.contains(where: \.isAwaitingUserApproval) {
 +                    self.state = .waitingForApproval
-+                } else if properties.isEmpty && (!self.hasAppleDriver || self.mode == .ours) {
++                } else if properties.contains(where: \.isUninstalling) {
++                    self.state = .rebootRequired
++                } else if allowStartupActions && properties.isEmpty && self.shouldActivateAtStartup {
 +                    self.activate()
 +                } else {
 +                    self.state = .notInstalled
 +                }
 +            case .failure(let error):
++                self.availableDriverUpdate = nil
 +                self.state = .failed(error.localizedDescription)
              }
 -            return
@@ -5622,6 +6089,18 @@ index 5347c78..be45141 100644
 -            state = .checking
 -            queryProperties()
 -            return
++    }
++
++    private var driverRemoval: DriverRemoval? {
++        get { UserDefaults.standard.string(forKey: Self.driverRemovalKey).flatMap(DriverRemoval.init(rawValue:)) }
++        set { UserDefaults.standard.set(newValue?.rawValue, forKey: Self.driverRemovalKey) }
++    }
++
++    var wantsOurDriver: Bool { mode == .ours && driverRemoval == nil }
++    var shouldFinishUninstallAfterRestart: Bool { driverRemoval == .app }
++
++    private var shouldActivateAtStartup: Bool {
++        driverRemoval == nil && (!hasAppleDriver || mode == .ours)
 +    }
 +
 +    private func enabledExtensions(in properties: [OSSystemExtensionProperties]) -> [OSSystemExtensionProperties] {
@@ -5643,14 +6122,20 @@ index 5347c78..be45141 100644
 -        // replacement flow when the app carries a newer driver. Only asking
 -        // for properties would leave an older driver in place after an
 -        // upgrade.
+-        activate()
 +        let release = bundle.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? ""
 +        let bundled = DriverVersion(release: release, build: build)
 +        let versions = enabled.map { DriverVersion(release: $0.bundleShortVersion, build: $0.bundleVersion) }
 +        let update = DriverUpdate(enabledVersions: versions, bundled: bundled)
 +        availableDriverUpdate = update
 +        return update
-+    }
-+
+     }
+ 
+-    private func queryProperties() {
+-        let request = OSSystemExtensionRequest.propertiesRequest(
+-            forExtensionWithIdentifier: Self.dextIdentifier, queue: .main)
+-        request.delegate = self
+-        OSSystemExtensionManager.shared.submitRequest(request)
 +    func checkForDriverUpdateAtLogin(completion: @escaping () -> Void) {
 +        guard isInApplications && launchAtLogin else { completion(); return }
 +        propertiesQuery.query(identifier: Self.dextIdentifier) { [weak self] result in
@@ -5665,19 +6150,14 @@ index 5347c78..be45141 100644
 +        }
 +    }
 +
-+    func installDriverUpdate() {
-+        guard availableDriverUpdate != nil else { return }
++    func installDriverUpdate(_ update: DriverUpdate) {
++        guard pendingOperation == nil, availableDriverUpdate == update else { return }
 +        interactiveSessionStarted = true
-         activate()
-     }
- 
--    private func queryProperties() {
--        let request = OSSystemExtensionRequest.propertiesRequest(
--            forExtensionWithIdentifier: Self.dextIdentifier, queue: .main)
--        request.delegate = self
--        OSSystemExtensionManager.shared.submitRequest(request)
++        inspectInstalledDriver(allowStartupActions: false, requestedUpdate: update)
++    }
++
 +    func retryDriverCheck() {
-+        inspectInstalledDriver()
++        inspectInstalledDriver(allowStartupActions: true)
      }
  
      /// macOS 27+: keep Apple's driver. Removes ours if it is installed.
@@ -5705,12 +6185,15 @@ index 5347c78..be45141 100644
 +    func setLaunchAtLogin(_ enabled: Bool) {
          do {
              if enabled { try SMAppService.mainApp.register() }
-             else if SMAppService.mainApp.status == .enabled { try SMAppService.mainApp.unregister() }
+-            else if SMAppService.mainApp.status == .enabled { try SMAppService.mainApp.unregister() }
++            else if [.enabled, .requiresApproval].contains(SMAppService.mainApp.status) {
++                try SMAppService.mainApp.unregister()
++            }
          } catch {
              NSLog("RTL8127App: login item %@ failed: %@", enabled ? "register" : "unregister", error.localizedDescription)
          }
 -        loginCheckEnabled = (SMAppService.mainApp.status == .enabled)
-+        launchAtLogin = (SMAppService.mainApp.status == .enabled)
++        refreshLaunchAtLogin()
 +        if enabled && launchAtLogin {
 +            UNUserNotificationCenter.current().requestAuthorization(options: [.alert, .sound]) { _, _ in }
 +        }
@@ -5723,18 +6206,14 @@ index 5347c78..be45141 100644
 -            NSApp.activate(ignoringOtherApps: true)
 -            NSApp.windows.first?.makeKeyAndOrderFront(nil)
 +    func checksAtLogin(_ card: CardInfo) -> Bool {
-+        if loginExclusions[card.loginID] != nil || loginExclusions[card.id] != nil {
-+            return false
-+        }
-+        return card.networkService != nil || !loginExclusions.values.contains(card.id)
++        loginExclusions[card.loginID] == nil && loginExclusions[card.id] == nil &&
++            !loginExclusions.values.contains(card.id)
 +    }
 +
 +    func setCheckAtLogin(_ enabled: Bool, for card: CardInfo) {
 +        if enabled {
-+            loginExclusions.removeValue(forKey: card.loginID)
-+            loginExclusions.removeValue(forKey: card.id)
-+            if card.networkService == nil {
-+                loginExclusions = loginExclusions.filter { $0.value != card.id }
++            loginExclusions = loginExclusions.filter {
++                $0.key != card.loginID && $0.key != card.id && $0.value != card.id
 +            }
          } else {
 -            NSApp.terminate(nil)
@@ -5753,7 +6232,7 @@ index 5347c78..be45141 100644
 +        }
 +        // Give Thunderbolt devices time to appear before inspecting their drivers.
 +        DispatchQueue.main.asyncAfter(deadline: .now() + 6) { [weak self] in
-+            guard let self else { completion(); return }
++            guard let self, SMAppService.mainApp.status == .enabled else { completion(); return }
 +            self.refreshHardware()
 +            let requests = self.loginNotificationRequests()
 +            guard !requests.isEmpty else { completion(); return }
@@ -5785,7 +6264,7 @@ index 5347c78..be45141 100644
 +            ))
 +        }
 +
-+        if hasAppleDriver && mode == .ours {
++        if hasAppleDriver && wantsOurDriver {
 +            let heldByApple = included.filter(\.usesAppleDriver)
 +            if !heldByApple.isEmpty {
 +                let names = heldByApple.map(\.displayName).formatted(.list(type: .and))
@@ -5814,13 +6293,18 @@ index 5347c78..be45141 100644
      }
  
      /// Remove the driver, forget the settings and move the app to the Trash.
-     func uninstallCompletely(installed: Bool) {
+-    func uninstallCompletely(installed: Bool) {
 -        pendingUninstall = true
 -        mode = nil
 -        setLoginCheck(false)
 -        if installed { deactivate() } else { finishUninstall() }
++    func uninstallCompletely() {
 +        guard pendingOperation == nil else { return }
-+        if installed { submit(.uninstall) } else { finishUninstall() }
++        switch state {
++        case .enabled: submit(.uninstall)
++        case .notInstalled: finishUninstall()
++        default: break
++        }
      }
  
      private func finishUninstall() {
@@ -5872,17 +6356,22 @@ index 5347c78..be45141 100644
 +    func deactivate() { submit(.remove) }
 +
 +    private func submit(_ kind: DriverOperation) {
-+        guard pendingOperation == nil else { return }
++        guard pendingOperation == nil, state != .rebootRequired else { return }
++        guard isInApplications else { state = .wrongLocation; return }
 +        let request = kind == .activate
 +            ? OSSystemExtensionRequest.activationRequest(forExtensionWithIdentifier: Self.dextIdentifier, queue: .main)
 +            : OSSystemExtensionRequest.deactivationRequest(forExtensionWithIdentifier: Self.dextIdentifier, queue: .main)
 +        let previousState = availableDriverUpdate != nil ? .enabled : state
-+        pendingOperation = PendingOperation(request: request, kind: kind, previousState: previousState)
++        pendingOperation = PendingOperation(request: request, kind: kind, previousState: previousState,
++                                            previousRemoval: driverRemoval)
++        // Remember an explicit removal even if the user quits before the request completes.
++        if kind == .remove { driverRemoval = .driver }
++        if kind == .uninstall { driverRemoval = .app }
 +        state = kind == .activate ? .installing : .removing
          request.delegate = self
          OSSystemExtensionManager.shared.submitRequest(request)
      }
-@@ -391,22 +991,11 @@ final class DriverManager: NSObject, ObservableObject, OSSystemExtensionRequestD
+@@ -391,22 +1197,11 @@ final class DriverManager: NSObject, ObservableObject, OSSystemExtensionRequestD
  
      // MARK: OSSystemExtensionRequestDelegate
  
@@ -5907,7 +6396,7 @@ index 5347c78..be45141 100644
          NSLog("RTL8127App: replacing driver %@ (%@) with %@ (%@)",
                existing.bundleShortVersion, existing.bundleVersion,
                ext.bundleShortVersion, ext.bundleVersion)
-@@ -414,59 +1003,112 @@ final class DriverManager: NSObject, ObservableObject, OSSystemExtensionRequestD
+@@ -414,59 +1209,120 @@ final class DriverManager: NSObject, ObservableObject, OSSystemExtensionRequestD
      }
  
      func requestNeedsUserApproval(_ request: OSSystemExtensionRequest) {
@@ -5949,35 +6438,42 @@ index 5347c78..be45141 100644
 -           ns.code == OSSystemExtensionError.requestCanceled.rawValue {
 -            // Typical for a deactivation request the user canceled.
 -            state = .enabled
--            return
-+        if ns.domain == OSSystemExtensionErrorDomain && ns.code == OSSystemExtensionError.requestCanceled.rawValue {
-+            state = operation.previousState == .checking ? .notInstalled : operation.previousState
-+        } else if ns.domain == OSSystemExtensionErrorDomain && ns.code == OSSystemExtensionError.extensionNotFound.rawValue
-+                    && operation.kind != .activate {
++        if ns.domain == OSSystemExtensionErrorDomain && ns.code == OSSystemExtensionError.extensionNotFound.rawValue
++            && operation.kind != .activate {
 +            finish(operation.kind, afterRestart: false)
-+        } else {
-+            state = .failed(error.localizedDescription)
+             return
          }
 -        if ns.domain == OSSystemExtensionErrorDomain,
 -           ns.code == OSSystemExtensionError.extensionNotFound.rawValue,
 -           hasAppleDriver {
 -            // Deactivating something that is not installed: nothing to do.
 -            state = .systemDriver
++
++        driverRemoval = operation.previousRemoval
++        if ns.domain == OSSystemExtensionErrorDomain && ns.code == OSSystemExtensionError.requestCanceled.rawValue {
++            state = operation.previousState == .checking ? .notInstalled : operation.previousState
++        } else {
++            state = .failed(error.localizedDescription)
++        }
 +    }
 +
 +    private func finish(_ operation: DriverOperation, afterRestart: Bool) {
 +        availableDriverUpdate = nil
-+        if operation == .switchToSystem { mode = .system }
-+        if operation == .uninstall {
-+            finishUninstall()
-             return
-         }
--        state = .failed(error.localizedDescription)
++        if operation == .activate {
++            driverRemoval = nil
++        } else if operation == .switchToSystem {
++            mode = .system
++        }
++
 +        if afterRestart {
 +            state = .rebootRequired
++        } else if operation == .uninstall {
++            finishUninstall()
+             return
 +        } else {
 +            state = operation == .activate ? .enabled : .notInstalled
-+        }
+         }
+-        state = .failed(error.localizedDescription)
 +        refreshHardware()
      }
  }
@@ -6032,12 +6528,12 @@ index 5347c78..be45141 100644
      let icon: String
      let color: Color
      let title: LocalizedStringKey
-+    let titleSuffix: LocalizedStringKey?
++    let titleSuffix: String?
      let detail: Detail
  
 -    init(icon: String, color: Color, title: LocalizedStringKey, @ViewBuilder detail: () -> Detail) {
 -        self.icon = icon; self.color = color; self.title = title; self.detail = detail()
-+    init(icon: String, color: Color, title: LocalizedStringKey, titleSuffix: LocalizedStringKey? = nil,
++    init(icon: String, color: Color, title: LocalizedStringKey, titleSuffix: String? = nil,
 +         @ViewBuilder detail: () -> Detail) {
 +        self.icon = icon
 +        self.color = color
@@ -6047,7 +6543,7 @@ index 5347c78..be45141 100644
      }
  
      var body: some View {
-@@ -476,7 +1118,15 @@ struct StatusRow<Detail: View>: View {
+@@ -476,7 +1332,15 @@ struct StatusRow<Detail: View>: View {
                  .foregroundStyle(color)
                  .frame(width: 28)
              VStack(alignment: .leading, spacing: 4) {
@@ -6056,7 +6552,7 @@ index 5347c78..be45141 100644
 +                    Text(title)
 +                    if let titleSuffix {
 +                        Text(verbatim: "-").accessibilityHidden(true)
-+                        Text(titleSuffix)
++                        Text(verbatim: titleSuffix)
 +                    }
 +                }
 +                .font(.headline)
@@ -6064,15 +6560,15 @@ index 5347c78..be45141 100644
                  detail
              }
              Spacer(minLength: 0)
-@@ -486,51 +1136,113 @@ struct StatusRow<Detail: View>: View {
+@@ -484,60 +1348,136 @@ struct StatusRow<Detail: View>: View {
+     }
+ }
  
- struct ContentView: View {
+-struct ContentView: View {
++private struct AppSettingsView: View {
      @ObservedObject var manager: DriverManager
+-    @State private var confirmUninstall = false
 +    let setMenuBarMode: (Bool) -> Void
-+    let reviewDriverUpdate: (DriverUpdate) -> Void
-     @State private var confirmUninstall = false
-+    @State private var detailsExpanded = false
-+    @State private var linkOptionsExpanded = false
  
      var body: some View {
 -        VStack(alignment: .leading, spacing: 20) {
@@ -6085,9 +6581,26 @@ index 5347c78..be45141 100644
 -            driverRow
 -            Divider()
 -            cardRow
--            Divider()
++        VStack(alignment: .leading, spacing: 12) {
++            settingsSwitch("Launch at Login", isOn: Binding(
++                get: { manager.launchAtLogin },
++                set: { manager.setLaunchAtLogin($0) }
++            ))
++            settingsSwitch("Menu Bar Item", isOn: Binding(
++                get: { manager.menuBarMode },
++                set: setMenuBarMode
++            ))
++            settingsSwitch("Prompt for Driver Updates on Startup", isOn: $manager.showDriverUpdatePanelAtStartup)
+             Divider()
 -            linkRow
--
++            Link("Help and reporting", destination: URL(string: "https://github.com/stefb69/RTL812xLucy")!)
++                .font(.footnote)
++        }
++        .toggleStyle(.switch)
++        .frame(width: 380, alignment: .leading)
++        .padding(20)
++    }
+ 
 -            HStack {
 -                Link("Help and reporting", destination: URL(string: "https://github.com/stefb69/RTL812xLucy")!)
 -                    .font(.footnote)
@@ -6095,6 +6608,25 @@ index 5347c78..be45141 100644
 -                if manager.state == .enabled {
 -                    Button("Remove driver…") { manager.deactivate() }
 -                        .font(.footnote)
++    private func settingsSwitch(_ title: LocalizedStringKey, isOn: Binding<Bool>) -> some View {
++        HStack {
++            Text(title)
++                .fixedSize(horizontal: false, vertical: true)
++                .accessibilityHidden(true)
++            Spacer(minLength: 8)
++            Toggle(title, isOn: isOn).labelsHidden()
++        }
++    }
++}
++
++struct ContentView: View {
++    @ObservedObject var manager: DriverManager
++    let reviewDriverUpdate: (DriverUpdate) -> Void
++    @State private var confirmUninstall = false
++    @State private var detailsExpanded = false
++    @State private var linkOptionsExpanded = false
++
++    var body: some View {
 +        NavigationSplitView {
 +            VStack(spacing: 0) {
 +                if manager.cards.isEmpty {
@@ -6105,7 +6637,7 @@ index 5347c78..be45141 100644
 +                        .frame(maxWidth: .infinity, maxHeight: .infinity)
 +                } else {
 +                    List(selection: Binding(
-+                        get: { manager.selectedCardID },
++                        get: { manager.selectedCard?.id },
 +                        set: { if let id = $0 { manager.selectedCardID = id } }
 +                    )) {
 +                        ForEach(manager.cards) { card in
@@ -6116,24 +6648,8 @@ index 5347c78..be45141 100644
                  }
 -                if manager.state == .enabled || manager.state == .systemDriver || manager.state == .choiceNeeded {
 -                    Button("Uninstall completely…") { confirmUninstall = true }
-+                Divider()
-+                VStack(alignment: .leading, spacing: 10) {
-+                    sidebarSwitch("Launch at Login", isOn: Binding(
-+                        get: { manager.launchAtLogin },
-+                        set: { manager.setLaunchAtLogin($0) }
-+                    ))
-+                    sidebarSwitch("Menu Bar Item", isOn: Binding(
-+                        get: { manager.menuBarMode },
-+                        set: setMenuBarMode
-+                    ))
-+                    Link("Help and reporting", destination: URL(string: "https://github.com/stefb69/RTL812xLucy")!)
-                         .font(.footnote)
-                 }
-+                .frame(maxWidth: .infinity, alignment: .leading)
-+                .toggleStyle(.switch)
-+                .padding(14)
-             }
--            .padding(.top, 4)
+-                        .font(.footnote)
++            }
 +            .navigationSplitViewColumnWidth(min: 200, ideal: 240)
 +        } detail: {
 +            ScrollView {
@@ -6154,10 +6670,11 @@ index 5347c78..be45141 100644
 +                    }
 +                    Divider()
 +                    appActions
-+                }
+                 }
 +                .frame(maxWidth: .infinity, alignment: .leading)
 +                .padding(24)
-+            }
+             }
+-            .padding(.top, 4)
 +            .navigationTitle("RTL8127 10GbE Driver")
          }
 -        .padding(24)
@@ -6167,7 +6684,7 @@ index 5347c78..be45141 100644
          .confirmationDialog("Uninstall the RTL8127 driver?", isPresented: $confirmUninstall, titleVisibility: .visible) {
              Button("Uninstall", role: .destructive) {
 -                manager.uninstallCompletely(installed: manager.state != .systemDriver)
-+                manager.uninstallCompletely(installed: manager.state != .notInstalled)
++                manager.uninstallCompletely()
              }
              Button("Cancel", role: .cancel) {}
          } message: {
@@ -6177,14 +6694,6 @@ index 5347c78..be45141 100644
      }
  
 -    // Step 1: the extension itself.
-+    private func sidebarSwitch(_ title: LocalizedStringKey, isOn: Binding<Bool>) -> some View {
-+        HStack {
-+            Text(title).accessibilityHidden(true)
-+            Spacer(minLength: 8)
-+            Toggle(title, isOn: isOn).labelsHidden()
-+        }
-+    }
-+
 +    private var appActions: some View {
 +        HStack {
 +            Spacer()
@@ -6207,7 +6716,18 @@ index 5347c78..be45141 100644
      @ViewBuilder private var driverRow: some View {
          switch manager.state {
          case .wrongLocation:
-@@ -554,22 +1266,19 @@ struct ContentView: View {
+             StatusRow(icon: "folder.badge.questionmark", color: .orange, title: "Move this app to Applications") {
+                 Text("macOS only installs drivers from apps located in the Applications folder.")
++                if let error = manager.moveToApplicationsError {
++                    Text(error).font(.footnote)
++                }
+                 Button("Move to Applications") { manager.moveToApplications() }
+                     .buttonStyle(.borderedProminent)
++                    .disabled(manager.isMovingToApplications)
+                     .padding(.top, 4)
+             }
+         case .checking:
+@@ -554,22 +1494,19 @@ struct ContentView: View {
                  HStack(spacing: 8) { ProgressView().controlSize(.small); Text("Removing…") }
                      .foregroundStyle(.secondary)
              }
@@ -6241,7 +6761,7 @@ index 5347c78..be45141 100644
              }
          case .waitingForApproval:
              StatusRow(icon: "exclamationmark.circle.fill", color: .orange, title: "Driver needs your approval") {
-@@ -579,15 +1288,32 @@ struct ContentView: View {
+@@ -579,15 +1516,32 @@ struct ContentView: View {
                      .padding(.top, 4)
              }
          case .enabled:
@@ -6282,12 +6802,16 @@ index 5347c78..be45141 100644
                  } else {
                      Text("Loads automatically whenever a supported card is connected.")
                          .foregroundStyle(.secondary)
-@@ -595,16 +1321,19 @@ struct ContentView: View {
+@@ -595,16 +1549,23 @@ struct ContentView: View {
              }
          case .rebootRequired:
              StatusRow(icon: "arrow.clockwise.circle.fill", color: .orange, title: "Restart required") {
 -                Text("The driver will be active after you restart your Mac.")
 +                Text("Restart your Mac to finish applying the driver change.")
++                if manager.shouldFinishUninstallAfterRestart {
++                    Text("After restarting, open this app and choose Uninstall Completely again.")
++                        .foregroundStyle(.secondary)
++                }
              }
          case .failed(let message):
              StatusRow(icon: "xmark.circle.fill", color: .red, title: "Installation failed") {
@@ -6307,16 +6831,22 @@ index 5347c78..be45141 100644
                      }
                  }
                  .padding(.top, 4)
-@@ -614,7 +1343,7 @@ struct ContentView: View {
+@@ -614,19 +1575,19 @@ struct ContentView: View {
  
      // Step 2: is a card present, and is the driver attached to it.
      @ViewBuilder private var cardRow: some View {
 -        if let card = manager.cards.first {
 +        if let card = manager.selectedCard {
              let attached = card.driver != nil
-             let replug = card.usesAppleDriver && manager.mode == .ours
+-            let replug = card.usesAppleDriver && manager.mode == .ours
++            let replug = card.usesAppleDriver && manager.wantsOurDriver
              StatusRow(icon: replug ? "exclamationmark.circle.fill" : (attached ? "checkmark.circle.fill" : "circle.dotted"),
-@@ -626,7 +1355,7 @@ struct ContentView: View {
+                       color: replug ? .orange : (attached ? .green : .secondary),
+                       title: "\(card.model) detected") {
+-                if card.usesAppleDriver && manager.mode == .ours {
++                if replug {
+                     Text("Connected via \(card.location), held by the macOS driver. Unplug and replug the card to switch to this driver.")
+                         .foregroundStyle(.secondary)
                  } else if card.usesAppleDriver {
                      Text("Connected via \(card.location), handled by the macOS driver.")
                          .foregroundStyle(.secondary)
@@ -6325,7 +6855,7 @@ index 5347c78..be45141 100644
                      Text("Connected via \(card.location), still attached to this driver. Unplug and replug the card so macOS takes it over.")
                          .foregroundStyle(.secondary)
                  } else if attached {
-@@ -639,10 +1368,11 @@ struct ContentView: View {
+@@ -639,10 +1600,11 @@ struct ContentView: View {
                      Text("Connected via \(card.location). Finish the driver installation above.")
                          .foregroundStyle(.secondary)
                  }
@@ -6339,7 +6869,7 @@ index 5347c78..be45141 100644
                      .foregroundStyle(.secondary)
              }
          }
-@@ -650,47 +1380,186 @@ struct ContentView: View {
+@@ -650,47 +1612,180 @@ struct ContentView: View {
  
      // Step 3: the network link.
      @ViewBuilder private var linkRow: some View {
@@ -6359,7 +6889,7 @@ index 5347c78..be45141 100644
 +            StatusRow(icon: up == false ? "network.slash" : "network",
 +                      color: up == true ? .green : (up == false ? .orange : .secondary),
 +                      title: up == true ? "Link up" : (up == false ? "No link" : "Network"),
-+                      titleSuffix: speed.map(speedText)) {
++                      titleSuffix: speed.map(linkSpeedText)) {
 +                VStack(alignment: .leading, spacing: 4) {
 +                    if let mtu = card.mtu {
 +                        Text("MTU \(String(mtu))").bold()
@@ -6416,17 +6946,12 @@ index 5347c78..be45141 100644
          }
      }
  
+-    private func speedText(_ mbps: Int) -> LocalizedStringKey {
+-        mbps >= 1000 ? "\(mbps / 1000) Gbit/s" : "\(mbps) Mbit/s"
 +    @ViewBuilder private func linkAddresses(_ card: CardInfo) -> some View {
 +        if let name = card.interface { Text(name).textSelection(.enabled) }
 +        if let mac = card.macAddress { Text(mac).monospaced().textSelection(.enabled) }
 +        if let ip = card.ipv4 { Text(ip).monospaced().textSelection(.enabled) }
-+    }
-+
-     private func speedText(_ mbps: Int) -> LocalizedStringKey {
--        mbps >= 1000 ? "\(mbps / 1000) Gbit/s" : "\(mbps) Mbit/s"
-+        guard mbps >= 1000 else { return "\(mbps) Mbit/s" }
-+        let gbps = (Double(mbps) / 1000).formatted(.number.precision(.fractionLength(0...3)))
-+        return "\(gbps) Gbit/s"
      }
  }
  
@@ -6464,8 +6989,7 @@ index 5347c78..be45141 100644
 +                .offset(y: -1)
 +                .frame(width: 16, height: 12)
 +                .contentShape(Rectangle())
-         }
--        .windowResizability(.contentSize)
++        }
 +    }
 +
 +    private enum PathFormat: CaseIterable, Hashable {
@@ -6538,7 +7062,8 @@ index 5347c78..be45141 100644
 +            }
 +            .frame(maxWidth: .infinity, alignment: .leading)
 +            .padding(.top, 4)
-+        }
+         }
+-        .windowResizability(.contentSize)
 +        .frame(maxWidth: .infinity, alignment: .leading)
 +        .font(.footnote)
 +    }
