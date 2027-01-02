@@ -22,7 +22,7 @@ checksums           rmd160  c2f67901a0b91ea7aa5e771f009c711b2ceabbe6 \
                     sha256  3caf9f5a4164611122d412bc11b2f9114fd29c85e1ba27bb38060d3c236bdc8d \
                     size    12061
 
-python.versions     310 311 312 313 314
+python.versions     310 311 312 313 314 315
 
 if {${name} ne ${subport}} {
     depends_lib-append  \
