@@ -1,0 +1,97 @@
+# -*- coding: utf-8; mode: tcl; tab-width: 4; indent-tabs-mode: nil; c-basic-offset: 4 -*- vim:fenc=utf-8:ft=tcl:et:sw=4:ts=4:sts=4
+
+PortSystem          1.0
+PortGroup           github 1.0
+
+github.setup        Cosmo pi-utility 0.2.2 v
+github.tarball_from archive
+revision            0
+
+categories          sysutils aqua
+platforms           {macosx >= 25}
+supported_archs     arm64
+license             MIT
+maintainers         {i0ntempest @i0ntempest} openmaintainer
+
+description         Raspberry Pi pinout and startup configuration utility
+long_description    Pi Utility displays Raspberry Pi board pinouts and ports, \
+                    edits startup configuration files, and manages boot order \
+                    and EEPROM settings on Raspberry Pi systems running Pectin.
+
+# PinoutKit is a local Swift package in the upstream build.
+set pinoutkit_commit \
+                    06b49d581c69d5c2793365ade1186b696ae1b9c0
+set pinoutkit_dist  PinoutKit-${pinoutkit_commit}
+master_sites-append https://github.com/Cosmo/PinoutKit/archive/${pinoutkit_commit}:pinoutkit
+distfiles-append    ${pinoutkit_dist}${extract.suffix}:pinoutkit
+
+checksums           ${distname}${extract.suffix} \
+                    rmd160  19ca3b2c4707a6fdd76dfe6d90efaebfd05d730c \
+                    sha256  77ca3cda84ec1f8df4b2376ee646b555d5130134ef0e7f54c55ac04a22563f89 \
+                    size    28871889 \
+                    ${pinoutkit_dist}${extract.suffix} \
+                    rmd160  f6a5c7188806fa17e44e0c04d72d62a5d8e35526 \
+                    sha256  af95ab1b2491a86f613c81eb4c9f678d97050bb082dbb1b26fac968f4ed646ab \
+                    size    826301
+
+post-extract {
+    ln -s ${pinoutkit_dist} ${workpath}/PinoutKit
+}
+
+use_xcode           yes
+use_configure       no
+universal_variant   no
+
+pre-fetch {
+    if {[vercmp ${xcodeversion} 26.0] < 0} {
+        return -code error "Pi Utility requires Xcode 26 or later."
+    }
+}
+
+build.cmd           swift
+build.target        build
+build.args          --configuration release --disable-sandbox --jobs ${build.jobs} \
+                    --cache-path \"${workpath}/SwiftPM/cache\" \
+                    --config-path \"${workpath}/SwiftPM/config\" \
+                    --security-path \"${workpath}/SwiftPM/security\"
+build.env-append    CLANG_MODULE_CACHE_PATH=${workpath}/ModuleCache \
+                    SWIFTPM_MODULECACHE_OVERRIDE=${workpath}/ModuleCache
+
+post-build {
+    exec /usr/bin/xcrun actool ${worksrcpath}/Resources/AppIcon.icon \
+        --compile ${workpath} --app-icon AppIcon --platform macosx \
+        --target-device mac --minimum-deployment-target ${macosx_deployment_target} \
+        --output-partial-info-plist ${workpath}/icon.plist
+}
+
+# Assemble and sign the app as in build.sh.
+destroot {
+    set app_name "Pi Utility"
+    set app_bundle "${destroot}${applications_dir}/${app_name}.app"
+    set contents ${app_bundle}/Contents
+    set resources ${contents}/Resources
+
+    xinstall -d ${contents}/MacOS ${resources}
+    xinstall -m 755 ${worksrcpath}/.build/release/PiUtility "${contents}/MacOS/${app_name}"
+    foreach resource {Boards Models Board.metal devices.json BOARD-LICENSE.txt Credits.html} {
+        copy ${worksrcpath}/Resources/${resource} ${resources}
+    }
+
+    xinstall -m 644 ${workpath}/AppIcon.icns ${workpath}/Assets.car ${resources}
+    xinstall -m 644 ${worksrcpath}/LICENSE ${resources}
+
+    exec /usr/libexec/PlistBuddy \
+        -c "Add CFBundleIdentifier string local.pi-utility" \
+        -c "Add CFBundleExecutable string ${app_name}" \
+        -c "Add CFBundleName string ${app_name}" \
+        -c "Add CFBundlePackageType string APPL" \
+        -c "Add CFBundleShortVersionString string ${version}" \
+        -c "Add CFBundleIconFile string AppIcon" \
+        -c "Add CFBundleIconName string AppIcon" \
+        -c "Add NSAppleEventsUsageDescription string Pi Utility restarts your Raspberry Pi when you choose Restart." \
+        -c "Add NSHighResolutionCapable bool true" \
+        -c "Add LSMinimumSystemVersion string ${macosx_deployment_target}" \
+        ${contents}/Info.plist
+
+    system "/usr/bin/codesign --sign - [shellescape ${app_bundle}]"
+}
