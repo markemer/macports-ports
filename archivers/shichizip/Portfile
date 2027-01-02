@@ -9,13 +9,12 @@ github.setup            idawnlight ShichiZip 0.4.0 v
 name                    [string tolower ${github.project}]
 github.tarball_from     releases
 distname                ${name}-${github.tag_prefix}${version}-source
-revision                0
+revision                1
 platforms               {darwin >= 23}
 categories              archivers aqua
 maintainers             {i0ntempest @i0ntempest} openmaintainer
 license                 LGPL-2.1
 platforms               macosx
-distname                ${name}-${github.tag_prefix}${version}-source
 
 description             7-Zip FM derivative intended for macOS
 long_description        ${github.project} is the missing 7-Zip derivative intended for macOS aiming\
@@ -29,6 +28,10 @@ set zig_series          0.17
 depends_build-append    port:zig-${zig_series}
 
 extract.rename          yes
+
+# quick actions for ad-hoc signing - https://github.com/idawnlight/ShichiZip/pull/83
+patchfiles-append       patch-shichizip-0.4.0-pr83-quick-actions.diff
+patch.args              -p1
 
 post-patch {
     if {[vercmp ${xcodeversion} < 26.4]} {

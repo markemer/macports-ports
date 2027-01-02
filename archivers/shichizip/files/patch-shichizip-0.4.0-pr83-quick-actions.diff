@@ -1,0 +1,521 @@
+diff --git a/ShichiZip/App/AppDelegate.swift b/ShichiZip/App/AppDelegate.swift
+index f152635..7faff6b 100644
+--- a/ShichiZip/App/AppDelegate.swift
++++ b/ShichiZip/App/AppDelegate.swift
+@@ -144,6 +144,8 @@ class AppDelegate: NSObject, NSApplicationDelegate, FileManagerDocumentOpenRouti
+     }
+ 
+     func application(_: NSApplication, open urls: [URL]) {
++        let senderAuditToken = urls.count == 1 ? NSAppleEventManager.shared().currentAppleEvent?
++            .attributeDescriptor(forKeyword: AEKeyword(keySenderAuditTokenAttr))?.data : nil
+         launchOpenCoordinator.noteLaunchOpenDelivered()
+ 
+         var archiveURLs: [URL] = []
+@@ -152,7 +154,7 @@ class AppDelegate: NSObject, NSApplicationDelegate, FileManagerDocumentOpenRouti
+             if url.isFileURL {
+                 archiveURLs.append(url)
+             } else if ShichiZipQuickActionTransport.canHandle(url) {
+-                quickActionHandler.handleLaunchURL(url)
++                quickActionHandler.handleLaunchURL(url, senderAuditToken: senderAuditToken)
+             }
+         }
+ 
+diff --git a/ShichiZip/App/AppQuickActionHandler.swift b/ShichiZip/App/AppQuickActionHandler.swift
+index f99c759..733baff 100644
+--- a/ShichiZip/App/AppQuickActionHandler.swift
++++ b/ShichiZip/App/AppQuickActionHandler.swift
+@@ -16,16 +16,14 @@ final class AppQuickActionHandler {
+         self.shouldRevealSmartQuickExtractDestination = shouldRevealSmartQuickExtractDestination
+     }
+ 
+-    func handleLaunchURL(_ url: URL) {
+-        SZLog.info(Self.logPrefix, "received launchURL=\(url.absoluteString)")
++    func handleLaunchURL(_ url: URL, senderAuditToken: Data?) {
+         do {
+-            SZLog.info(Self.logPrefix, "consuming launchURL=\(url.absoluteString)")
+-            let request = try ShichiZipQuickActionTransport.consumeRequest(from: url)
++            let request = try ShichiZipQuickActionTransport.consumeRequest(from: url, senderAuditToken: senderAuditToken)
+             SZLog.info(Self.logPrefix, "decoded request action=\(request.action.rawValue) pathCount=\(request.paths.count)")
+             NSApp.activate(ignoringOtherApps: true)
+             try handle(request)
+         } catch {
+-            SZLog.error(Self.logPrefix, "failed launchURL=\(url.absoluteString) error=\(String(describing: error))")
++            SZLog.error(Self.logPrefix, "failed to consume Quick Action error=\(String(describing: error))")
+             szPresentError(error, for: NSApp.keyWindow ?? NSApp.mainWindow)
+         }
+     }
+diff --git a/ShichiZip/QuickActions/Extensions/QuickActionRequestPipeline.swift b/ShichiZip/QuickActions/Extensions/QuickActionRequestPipeline.swift
+index 6056f73..af1e4f6 100644
+--- a/ShichiZip/QuickActions/Extensions/QuickActionRequestPipeline.swift
++++ b/ShichiZip/QuickActions/Extensions/QuickActionRequestPipeline.swift
+@@ -4,12 +4,25 @@ import Foundation
+ @MainActor
+ protocol ShichiZipQuickActionLaunching {
+     func open(_ url: URL) -> Bool
++    func openInContainingApp(_ url: URL) async -> Bool
+ }
+ 
+ struct ShichiZipWorkspaceQuickActionLauncher: ShichiZipQuickActionLaunching {
+     func open(_ url: URL) -> Bool {
+         NSWorkspace.shared.open(url)
+     }
++
++    func openInContainingApp(_ url: URL) async -> Bool {
++        let bundle = Bundle.main.bundleURL
++        let app = bundle.deletingLastPathComponent().deletingLastPathComponent().deletingLastPathComponent()
++        guard bundle.pathExtension == "appex", app.pathExtension == "app" else { return open(url) }
++
++        let configuration = NSWorkspace.OpenConfiguration()
++        configuration.allowsRunningApplicationSubstitution = false
++        configuration.addsToRecentItems = false
++        let launched = try? await NSWorkspace.shared.open([url], withApplicationAt: app, configuration: configuration)
++        return launched != nil
++    }
+ }
+ 
+ @MainActor
+@@ -32,17 +45,18 @@ struct ShichiZipQuickActionRequestPipeline {
+                                                                               action: policy.action)
+             logger.log("resolved fileURLCount=\(fileURLs.count)")
+             let request = try policy.makeRequest(from: fileURLs)
+-            let launchURL = try ShichiZipQuickActionTransport.launchURL(for: request)
+-            let didLaunch = launcher.open(launchURL)
+-
+-            logger.log("workspace open success=\(didLaunch) url=\(launchURL.absoluteString)")
+-
+-            if didLaunch {
+-                complete(context)
++            if ShichiZipQuickActionTransport.usesAdHocPasteboard {
++                try await ShichiZipQuickActionTransport.sendViaPasteboard(request, open: launcher.openInContainingApp)
+             } else {
+-                ShichiZipQuickActionTransport.releasePayload(for: launchURL)
+-                cancel(context, error: ShichiZipQuickActionError.launchFailed)
++                let launchURL = try ShichiZipQuickActionTransport.launchURL(for: request)
++                let didLaunch = launcher.open(launchURL)
++                logger.log("workspace open success=\(didLaunch) url=\(launchURL.absoluteString)")
++                guard didLaunch else {
++                    ShichiZipQuickActionTransport.releasePayload(for: launchURL)
++                    throw ShichiZipQuickActionError.launchFailed
++                }
+             }
++            complete(context)
+         } catch ShichiZipQuickActionInputError.emptyExtensionContext {
+             logger.log("completing host request with an empty extension context")
+             complete(context)
+diff --git a/ShichiZip/QuickActions/QuickActionTransport.swift b/ShichiZip/QuickActions/QuickActionTransport.swift
+index 72fc71f..b7c78ef 100644
+--- a/ShichiZip/QuickActions/QuickActionTransport.swift
++++ b/ShichiZip/QuickActions/QuickActionTransport.swift
+@@ -1,7 +1,15 @@
++import AppKit
++import CryptoKit
+ import Foundation
+ import os
++import Security
+ 
+ public enum ShichiZipQuickActionTransport {
++    private enum Payload {
++        case file(UUID)
++        case pasteboard(UUID, sha256: String)
++    }
++
+     private static let launchHost = "quick-action"
+     private static let launchPath = "/finder"
+     private static let requestQueryItemName = "request"
+@@ -26,6 +34,21 @@ public enum ShichiZipQuickActionTransport {
+         SZSharedUserDefaults.appGroupIdentifier
+     }
+ 
++    static var usesAdHocPasteboard: Bool {
++        #if DEBUG
++            if getenv(requestDirectoryOverrideEnvironmentKey) != nil { return false }
++        #endif
++        guard appGroupIdentifier == nil else { return false }
++
++        var code: SecCode?
++        var staticCode: SecStaticCode?
++        guard SecCodeCopySelf([], &code) == errSecSuccess, let code,
++              SecCodeCheckValidity(code, [], nil) == errSecSuccess,
++              SecCodeCopyStaticCode(code, [], &staticCode) == errSecSuccess, let staticCode
++        else { return false }
++        return adHocCodeHash(staticCode) != nil
++    }
++
+     public static func canHandle(_ url: URL) -> Bool {
+         guard let scheme = url.scheme?.lowercased(),
+               let host = url.host?.lowercased()
+@@ -39,14 +62,40 @@ public enum ShichiZipQuickActionTransport {
+     static func launchURL(for request: ShichiZipQuickActionRequest) throws -> URL {
+         cleanupStalePayloads()
+         let requestIdentifier = try store(request)
+-        let launchURL = try makeLaunchURL(forRequestIdentifier: requestIdentifier)
++        let launchURL = try makeLaunchURL(queryItems: [URLQueryItem(name: requestQueryItemName, value: requestIdentifier)])
+         log("staged request action=\(request.action.rawValue) bundle=\(bundleIdentifier) appGroupIdentifier=\(appGroupIdentifier ?? "<missing>") launchURL=\(launchURL.absoluteString)")
+         return launchURL
+     }
+ 
+-    public static func consumeRequest(from launchURL: URL) throws -> ShichiZipQuickActionRequest {
+-        let requestFileURL = try requestFileURL(from: launchURL)
+-        log("consuming request bundle=\(bundleIdentifier) appGroupIdentifier=\(appGroupIdentifier ?? "<missing>") requestFile=\(requestFileURL.path) launchURL=\(launchURL.absoluteString)")
++    public static func consumeRequest(from launchURL: URL, senderAuditToken: Data? = nil) throws -> ShichiZipQuickActionRequest {
++        try consumeRequest(from: launchURL, senderAuditToken: senderAuditToken, allowPasteboard: usesAdHocPasteboard)
++    }
++
++    static func consumeRequest(from launchURL: URL, senderAuditToken: Data?, allowPasteboard: Bool,
++                               verifySender: (Data) -> Bool = isEmbeddedQuickAction) throws -> ShichiZipQuickActionRequest
++    {
++        switch try payload(from: launchURL) {
++        case let .file(id):
++            return try consumeFileRequest(for: id)
++        case let .pasteboard(id, sha256):
++            // Never open a named pasteboard on the authority of a URL alone.
++            guard allowPasteboard, let senderAuditToken,
++                  senderAuditToken.count == MemoryLayout<audit_token_t>.size,
++                  verifySender(senderAuditToken)
++            else { throw ShichiZipQuickActionError.transportUnavailable }
++
++            let board = pasteboard(for: id)
++            defer { board.clearContents() }
++            guard let data = board.data(forType: payloadType), hex(SHA256.hash(data: data)) == sha256 else {
++                throw ShichiZipQuickActionError.invalidPayload
++            }
++            return try decodeRequest(data)
++        }
++    }
++
++    private static func consumeFileRequest(for id: UUID) throws -> ShichiZipQuickActionRequest {
++        let requestFileURL = try requestFileURL(for: id)
++        log("consuming request bundle=\(bundleIdentifier) appGroupIdentifier=\(appGroupIdentifier ?? "<missing>") requestFile=\(requestFileURL.path)")
+         defer { removeRequestFile(at: requestFileURL, reason: "consumed") }
+ 
+         let data: Data
+@@ -61,20 +110,22 @@ public enum ShichiZipQuickActionTransport {
+             throw ShichiZipQuickActionError.missingPayload
+         }
+ 
++        let request = try decodeRequest(data)
++        log("consumed request action=\(request.action.rawValue) requestFile=\(requestFileURL.path)")
++        return request
++    }
++
++    private static func decodeRequest(_ data: Data) throws -> ShichiZipQuickActionRequest {
+         let request = try JSONDecoder().decode(ShichiZipQuickActionRequest.self, from: data)
+         guard request.version == ShichiZipQuickActionRequest.currentVersion else {
+             throw ShichiZipQuickActionError.invalidPayload
+         }
+-
+-        log("consumed request action=\(request.action.rawValue) requestFile=\(requestFileURL.path)")
+         return request
+     }
+ 
+     static func releasePayload(for launchURL: URL) {
+-        guard let requestFileURL = try? requestFileURL(from: launchURL) else {
+-            log("release skipped for invalid launchURL=\(launchURL.absoluteString)")
+-            return
+-        }
++        guard case let .file(id) = try? payload(from: launchURL),
++              let requestFileURL = try? requestFileURL(for: id) else { return }
+ 
+         removeRequestFile(at: requestFileURL, reason: "released")
+     }
+@@ -112,7 +163,7 @@ public enum ShichiZipQuickActionTransport {
+     }
+ 
+     private static func store(_ request: ShichiZipQuickActionRequest) throws -> String {
+-        let requestIdentifier = UUID().uuidString.lowercased()
++        let requestIdentifier = UUID()
+         let requestFileURL = try requestFileURL(for: requestIdentifier)
+         let data = try JSONEncoder().encode(request)
+ 
+@@ -126,15 +177,15 @@ public enum ShichiZipQuickActionTransport {
+         }
+ 
+         log("wrote request payload action=\(request.action.rawValue) bundle=\(bundleIdentifier) appGroupIdentifier=\(appGroupIdentifier ?? "<missing>") requestFile=\(requestFileURL.path)")
+-        return requestIdentifier
++        return requestIdentifier.uuidString.lowercased()
+     }
+ 
+-    private static func makeLaunchURL(forRequestIdentifier requestIdentifier: String) throws -> URL {
++    private static func makeLaunchURL(queryItems: [URLQueryItem]) throws -> URL {
+         var components = URLComponents()
+         components.scheme = urlScheme
+         components.host = launchHost
+         components.path = launchPath
+-        components.queryItems = [URLQueryItem(name: requestQueryItemName, value: requestIdentifier)]
++        components.queryItems = queryItems
+ 
+         guard let launchURL = components.url else {
+             throw ShichiZipQuickActionError.invalidLaunchURL
+@@ -143,32 +194,29 @@ public enum ShichiZipQuickActionTransport {
+         return launchURL
+     }
+ 
+-    private static func requestFileURL(from launchURL: URL) throws -> URL {
+-        guard let requestIdentifier = requestIdentifier(from: launchURL) else {
+-            throw ShichiZipQuickActionError.invalidLaunchURL
+-        }
+-
+-        return try requestFileURL(for: requestIdentifier)
+-    }
++    private static func payload(from launchURL: URL) throws -> Payload {
++        guard canHandle(launchURL),
++              let items = URLComponents(url: launchURL, resolvingAgainstBaseURL: false)?.queryItems
++        else { throw ShichiZipQuickActionError.invalidLaunchURL }
+ 
+-    private static func requestFileURL(for requestIdentifier: String) throws -> URL {
+-        guard let requestUUID = UUID(uuidString: requestIdentifier) else {
+-            throw ShichiZipQuickActionError.invalidLaunchURL
++        if items.count == 1, items[0].name == requestQueryItemName,
++           let value = items[0].value, let id = UUID(uuidString: value)
++        {
++            return .file(id)
+         }
+ 
+-        return try requestDirectoryURL()
+-            .appendingPathComponent(requestUUID.uuidString.lowercased())
+-            .appendingPathExtension("json")
++        guard items.count == 2,
++              let value = items.first(where: { $0.name == "pasteboard" })?.value, let id = UUID(uuidString: value),
++              let digest = items.first(where: { $0.name == "sha256" })?.value,
++              digest.wholeMatch(of: /[0-9a-f]{64}/) != nil
++        else { throw ShichiZipQuickActionError.invalidLaunchURL }
++        return .pasteboard(id, sha256: digest)
+     }
+ 
+-    private static func requestIdentifier(from launchURL: URL) -> String? {
+-        guard canHandle(launchURL),
+-              let components = URLComponents(url: launchURL, resolvingAgainstBaseURL: false)
+-        else {
+-            return nil
+-        }
+-
+-        return components.queryItems?.first(where: { $0.name == requestQueryItemName })?.value
++    private static func requestFileURL(for id: UUID) throws -> URL {
++        try requestDirectoryURL()
++            .appendingPathComponent(id.uuidString.lowercased())
++            .appendingPathExtension("json")
+     }
+ 
+     private static func requestDirectoryURL() throws -> URL {
+@@ -260,3 +308,89 @@ public enum ShichiZipQuickActionTransport {
+         SZLog.info("QuickActionTransport", message)
+     }
+ }
++
++// MARK: - Ad-hoc Quick Actions
++
++extension ShichiZipQuickActionTransport {
++    private static let payloadType = NSPasteboard.PasteboardType("ee.dawn.ShichiZip.quick-action-request")
++
++    private static func pasteboard(for id: UUID) -> NSPasteboard {
++        NSPasteboard(name: NSPasteboard.Name("ee.dawn.ShichiZip.quick-action.\(id.uuidString.lowercased())"))
++    }
++
++    @MainActor
++    static func sendViaPasteboard(_ request: ShichiZipQuickActionRequest,
++                                  timeout: Duration = .seconds(10),
++                                  release: (NSPasteboard) -> Void = { $0.releaseGlobally() },
++                                  open: @MainActor (URL) async throws -> Bool) async throws
++    {
++        let id = UUID()
++        let data = try JSONEncoder().encode(request)
++        let url = try makeLaunchURL(queryItems: [
++            URLQueryItem(name: "pasteboard", value: id.uuidString.lowercased()),
++            URLQueryItem(name: "sha256", value: hex(SHA256.hash(data: data))),
++        ])
++        let board = pasteboard(for: id)
++        defer { release(board) }
++        board.clearContents()
++        guard board.setData(data, forType: payloadType) else { throw ShichiZipQuickActionError.transportUnavailable }
++        let initialChangeCount = board.changeCount
++        try Task.checkCancellation()
++        guard try await open(url) else { throw ShichiZipQuickActionError.launchFailed }
++
++        // The app must validate the live extension before it can take the request.
++        let deadline = ContinuousClock.now + timeout
++        while board.changeCount == initialChangeCount {
++            guard ContinuousClock.now < deadline else { throw ShichiZipQuickActionError.launchFailed }
++            try await Task.sleep(for: .milliseconds(25))
++        }
++    }
++
++    private static func isEmbeddedQuickAction(_ token: Data) -> Bool {
++        var guest: SecCode?
++        var staticGuest: SecStaticCode?
++        var path: CFURL?
++        let attributes = [kSecGuestAttributeAudit as String: token] as CFDictionary
++        guard SecCodeCopyGuestWithAttributes(nil, attributes, [], &guest) == errSecSuccess, let guest,
++              SecCodeCopyStaticCode(guest, [], &staticGuest) == errSecSuccess, let staticGuest,
++              SecCodeCopyPath(staticGuest, [], &path) == errSecSuccess, let path,
++              let plugIns = Bundle.main.builtInPlugInsURL?.resolvingSymlinksInPath(),
++              let urls = try? FileManager.default.contentsOfDirectory(at: plugIns, includingPropertiesForKeys: nil)
++        else { return false }
++
++        let guestPath = (path as URL).resolvingSymlinksInPath().standardizedFileURL.path
++        guard let url = urls.first(where: { $0.pathExtension == "appex" && $0.standardizedFileURL.path == guestPath }),
++              let bundle = Bundle(url: url),
++              let info = bundle.object(forInfoDictionaryKey: "NSExtension") as? [String: Any],
++              info["NSExtensionPointIdentifier"] as? String == "com.apple.services",
++              let architectures = bundle.executableArchitectures
++        else { return false }
++
++        // Pin to the installed extension, not a requirement supplied by the sender.
++        // Each slice of a universal executable has its own CodeDirectory.
++        return architectures.contains { architecture in
++            var embedded: SecStaticCode?
++            var requirement: SecRequirement?
++            let attributes = [kSecCodeAttributeArchitecture as String: architecture] as CFDictionary
++            guard SecStaticCodeCreateWithPathAndAttributes(url as CFURL, [], attributes, &embedded) == errSecSuccess, let embedded,
++                  let hash = adHocCodeHash(embedded),
++                  SecRequirementCreateWithString("cdhash H\"\(hex(hash))\"" as CFString, [], &requirement) == errSecSuccess,
++                  let requirement else { return false }
++            return SecCodeCheckValidity(guest, [], requirement) == errSecSuccess
++        }
++    }
++
++    private static func adHocCodeHash(_ code: SecStaticCode) -> Data? {
++        var information: CFDictionary?
++        guard SecCodeCopySigningInformation(code, [], &information) == errSecSuccess,
++              let info = information as? [String: Any],
++              let flags = info[kSecCodeInfoFlags as String] as? NSNumber,
++              SecCodeSignatureFlags(rawValue: flags.uint32Value).contains(.adhoc)
++        else { return nil }
++        return info[kSecCodeInfoUnique as String] as? Data
++    }
++
++    private static func hex(_ bytes: some Sequence<UInt8>) -> String {
++        bytes.map { String(format: "%02x", $0) }.joined()
++    }
++}
+diff --git a/ShichiZipTests/QuickActionTransportTests.swift b/ShichiZipTests/QuickActionTransportTests.swift
+index a5248f4..91568d7 100644
+--- a/ShichiZipTests/QuickActionTransportTests.swift
++++ b/ShichiZipTests/QuickActionTransportTests.swift
+@@ -1,3 +1,4 @@
++import AppKit
+ import Foundation
+ @testable import ShichiZipQuickActionCore
+ import XCTest
+@@ -8,6 +9,7 @@ import XCTest
+ #endif
+ 
+ final class QuickActionTransportTests: XCTestCase {
++    private typealias Transport = ShichiZipQuickActionTransport
+     private var requestDirectoryURL: URL!
+ 
+     override func setUp() {
+@@ -157,6 +159,114 @@ final class QuickActionTransportTests: XCTestCase {
+         XCTAssertEqual(stagedPayloadURLs().count, 0)
+     }
+ 
++    func testRejectsAmbiguousOrMalformedQuickActionURLs() throws {
++        let id = UUID().uuidString.lowercased()
++        let hash = String(repeating: "ab", count: 32)
++        for query in [
++            "request=bad", "request=\(id)&request=\(id)", "request=\(id)&other=value",
++            "request=\(id)&pasteboard=\(id)&sha256=\(hash)", "pasteboard=\(id)", "sha256=\(hash)",
++            "pasteboard=\(id)&pasteboard=\(id)", "pasteboard=bad&sha256=\(hash)",
++            "pasteboard=\(id)&sha256=abc", "pasteboard=\(id)&sha256=\(hash.uppercased())",
++            "pasteboard=\(id)&sha256=\(hash)&sha256=\(hash)",
++        ] {
++            let url = try XCTUnwrap(URL(string: "\(Transport.urlScheme)://quick-action/finder?\(query)"))
++            XCTAssertThrowsError(try Transport.consumeRequest(from: url)) { error in
++                guard case ShichiZipQuickActionError.invalidLaunchURL = error else {
++                    return XCTFail("Expected invalidLaunchURL for \(query), got \(error)")
++                }
++            }
++        }
++    }
++
++    @MainActor
++    func testAdHocPasteboardRoundTripWaitsForReceiptAndReleasesOnce() async throws {
++        let request = ShichiZipQuickActionRequest(action: .compress, fileURLs: [requestDirectoryURL])
++        let token = Data(repeating: 1, count: MemoryLayout<audit_token_t>.size)
++        var receipt: Task<ShichiZipQuickActionRequest, Error>?
++        var releases = 0
++        try await Transport.sendViaPasteboard(request, timeout: .seconds(2), release: { board in
++            releases += 1
++            board.releaseGlobally()
++        }) { url in
++            XCTAssertEqual(url.scheme, Transport.urlScheme)
++            XCTAssertEqual(url.host, "quick-action")
++            XCTAssertEqual(url.path, "/finder")
++            receipt = Task { @MainActor in
++                try Transport.consumeRequest(from: url, senderAuditToken: token, allowPasteboard: true) { $0 == token }
++            }
++            return true
++        }
++        let received = try await XCTUnwrap(receipt).value
++        XCTAssertEqual(received.action, request.action)
++        XCTAssertEqual(received.paths, request.paths)
++        XCTAssertEqual(releases, 1)
++        XCTAssertTrue(stagedPayloadURLs().isEmpty)
++    }
++
++    @MainActor
++    func testPasteboardRequiresAdHocHostVerifiedSenderAndOriginalBytes() async throws {
++        let request = ShichiZipQuickActionRequest(action: .showInFileManager, fileURLs: [requestDirectoryURL])
++        let token = Data(repeating: 1, count: MemoryLayout<audit_token_t>.size)
++        let other = Data(repeating: 2, count: token.count)
++        XCTAssertFalse(Transport.usesAdHocPasteboard, "A test directory must keep the file transport")
++        try await Transport.sendViaPasteboard(request, timeout: .seconds(2)) { url in
++            let items = try XCTUnwrap(URLComponents(url: url, resolvingAgainstBaseURL: false)?.queryItems)
++            let id = try XCTUnwrap(items.first { $0.name == "pasteboard" }?.value)
++            let board = NSPasteboard(name: NSPasteboard.Name("ee.dawn.ShichiZip.quick-action.\(id)"))
++            let type = NSPasteboard.PasteboardType("ee.dawn.ShichiZip.quick-action-request")
++            let data = try XCTUnwrap(board.data(forType: type))
++            let initialCount = board.changeCount
++            let rejected: [(Bool, Data?)] = [(false, token), (true, nil), (true, Data()), (true, other)]
++            for (allowed, sender) in rejected {
++                XCTAssertThrowsError(try Transport.consumeRequest(from: url, senderAuditToken: sender, allowPasteboard: allowed) { $0 == token }) { error in
++                    guard case ShichiZipQuickActionError.transportUnavailable = error else {
++                        return XCTFail("Expected transportUnavailable, got \(error)")
++                    }
++                }
++                XCTAssertEqual(board.changeCount, initialCount)
++                XCTAssertEqual(board.data(forType: type), data)
++            }
++
++            // The JSON remains valid, but its exact bytes no longer match the launch URL.
++            board.clearContents()
++            XCTAssertTrue(board.setData(data + Data(" ".utf8), forType: type))
++            let changedCount = board.changeCount
++            XCTAssertThrowsError(try Transport.consumeRequest(from: url, senderAuditToken: token, allowPasteboard: true) { $0 == token }) { error in
++                guard case ShichiZipQuickActionError.invalidPayload = error else {
++                    return XCTFail("Expected invalidPayload, got \(error)")
++                }
++            }
++            XCTAssertNotEqual(board.changeCount, changedCount)
++            return true
++        }
++    }
++
++    @MainActor
++    func testAdHocPasteboardReleasesOnLaunchFailureTimeoutAndCancellation() async throws {
++        let request = ShichiZipQuickActionRequest(action: .openInShichiZip, fileURLs: [requestDirectoryURL])
++        var releases = 0
++        let release = { (board: NSPasteboard) in
++            releases += 1
++            board.releaseGlobally()
++        }
++        for opened in [false, true] {
++            do {
++                try await Transport.sendViaPasteboard(request, timeout: .zero, release: release) { _ in opened }
++                XCTFail("Expected launch failure or timeout")
++            } catch ShichiZipQuickActionError.launchFailed {}
++        }
++
++        let task = Task { @MainActor in
++            try await Transport.sendViaPasteboard(request, release: release) { _ in true }
++        }
++        task.cancel()
++        do {
++            try await task.value
++            XCTFail("Expected cancellation")
++        } catch is CancellationError {}
++        XCTAssertEqual(releases, 3)
++    }
++
+     func testSmartQuickExtractLaunchURLRejectsDifferentScheme() throws {
+         let request = ShichiZipQuickActionRequest(action: .smartQuickExtract,
+                                                   fileURLs: [URL(fileURLWithPath: "/tmp/archive.7z")])
